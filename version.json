@@ -1,7 +1,7 @@
 {
-  "versionCode": 24,
-  "versionName": "2.6.7",
-  "notes": "Importi in USDT. Per ogni segnale: leva massima consigliata e tabella 'con 50 USDT di margine a leva 3x/5x/10x/15x/20x' con guadagno, perdita e avviso liquidazione.",
-  "apk": "Segnali-2.6.7.apk",
-  "sha256": "598bf0a93017984c2fbcddb6a36adbf18bf5c8d442bbc8bae01449a921bfb377"
+  "versionCode": 25,
+  "versionName": "2.6.8",
+  "notes": "Nuova grafica: bilancio grande in alto, barra stop → obiettivo con il prezzo che si sposta, mini grafico accanto al prezzo, guadagno/perdita alla leva consigliata su ogni scheda.",
+  "apk": "Segnali-2.6.8.apk",
+  "sha256": "79ba7321120400c4efc4846b078d924c98ad87194fcce69225bc706dcaf009eb"
 }
