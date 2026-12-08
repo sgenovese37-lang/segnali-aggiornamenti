@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
-  "notes": "Novità: pulsante \"L'ho aperta\" con il tuo bilancio, avviso a metà strada, prezzo attuale e avviso se il segnale è ancora valido, mini grafico, riepilogo della domenica, widget per la Home. In \"Di più\" solo segnali di forza Alta o Buona.",
-  "apk": "Segnali-1.8.apk",
-  "sha256": "e9a053afba61d0e1591716f002c1c5ee90e281d47d227530d18abd2120d53e0d"
+  "versionCode": 10,
+  "versionName": "1.9",
+  "notes": "Corretti i segni di obiettivo e stop nei segnali SHORT. Nuovi loghi per criptovalute e azioni. Include tutte le novità della 1.8: \"L'ho aperta\", avviso a metà strada, prezzo attuale, mini grafico, riepilogo della domenica e widget.",
+  "apk": "Segnali-1.9.apk",
+  "sha256": "1f3f30174ee41bb5b5e86752b5dbf853a0c353b786f6436488304b2b828536d5"
 }
