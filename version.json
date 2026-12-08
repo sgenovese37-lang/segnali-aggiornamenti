@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "2.6.5",
-  "notes": "Nuovo: trascina la pagina verso il basso (quando sei in cima) per aggiornare subito i prezzi dei segnali in corso.",
-  "apk": "Segnali-2.6.5.apk",
-  "sha256": "bde7176cdb00b8415881d7eda0eec9f1262db7226f441f3edc162d2f323f6f08"
+  "versionCode": 23,
+  "versionName": "2.6.6",
+  "notes": "Nuovo in Impostazioni: massimo di segnali al giorno (3, 5, 8 o senza limite, predefinito 5). Se l'app ne trova di più ti manda solo i più forti. Vedi anche quanti ne sono arrivati oggi e negli ultimi 7 giorni.",
+  "apk": "Segnali-2.6.6.apk",
+  "sha256": "dc6476adc71c07b84e8e910928894a3f3588abddc265a75a4a6d61a1132a441c"
 }
