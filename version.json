@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "2.0",
-  "notes": "Segni corretti di obiettivo e stop nei segnali SHORT, loghi di cripto e azioni, e d'ora in poi una notifica quando c'è un aggiornamento.",
-  "apk": "Segnali-2.0.apk",
-  "sha256": "fb269ba23a4caf9037902d08f09084bdb4ddb599c9d5d1d35a3d20abf8da3462"
+  "versionCode": 12,
+  "versionName": "2.1",
+  "notes": "I segnali non più validi spariscono da soli. Prezzo attuale aggiornato appena apri l'app. Molta meno batteria e meno dati: si scaricano solo le candele nuove e la verifica storica dei mercati automatici si fa in Wi-Fi.",
+  "apk": "Segnali-2.1.apk",
+  "sha256": "699066c799248b94ce4ce88ae38f5d2ccc51051bd697a1a9bfd66e4c23bd6ac0"
 }
