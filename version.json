@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
-  "notes": "Corretti i segni di obiettivo e stop nei segnali SHORT. Nuovi loghi per criptovalute e azioni. Include tutte le novità della 1.8: \"L'ho aperta\", avviso a metà strada, prezzo attuale, mini grafico, riepilogo della domenica e widget.",
-  "apk": "Segnali-1.9.apk",
-  "sha256": "1f3f30174ee41bb5b5e86752b5dbf853a0c353b786f6436488304b2b828536d5"
+  "versionCode": 11,
+  "versionName": "2.0",
+  "notes": "Segni corretti di obiettivo e stop nei segnali SHORT, loghi di cripto e azioni, e d'ora in poi una notifica quando c'è un aggiornamento.",
+  "apk": "Segnali-2.0.apk",
+  "sha256": "fb269ba23a4caf9037902d08f09084bdb4ddb599c9d5d1d35a3d20abf8da3462"
 }
