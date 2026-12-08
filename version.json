@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "notes": "Scritte più grandi e più leggibili in tutta l'app.",
-  "apk": "Segnali-1.7.apk",
-  "sha256": "c350ea6bb693da16ce99323c5c86817bd29730dfa20b8e5da2b49da4ff9a9a98"
+  "versionCode": 9,
+  "versionName": "1.8",
+  "notes": "Novità: pulsante \"L'ho aperta\" con il tuo bilancio, avviso a metà strada, prezzo attuale e avviso se il segnale è ancora valido, mini grafico, riepilogo della domenica, widget per la Home. In \"Di più\" solo segnali di forza Alta o Buona.",
+  "apk": "Segnali-1.8.apk",
+  "sha256": "e9a053afba61d0e1591716f002c1c5ee90e281d47d227530d18abd2120d53e0d"
 }
