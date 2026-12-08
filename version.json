@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "2.4",
-  "notes": "Il prezzo attuale dei segnali in corso ora è quello di adesso e si aggiorna ogni minuto mentre l'app è aperta, con l'orario accanto. L'app cerca i nuovi aggiornamenti più spesso.",
-  "apk": "Segnali-2.4.apk",
-  "sha256": "98b776e43743a5d73eeeecbd92eed3e98ebc9b52e480c3d190db6741ae18bd5f"
+  "versionCode": 16,
+  "versionName": "2.5",
+  "notes": "Riquadri dei segnali più compatti: ne vedi almeno 3 senza scorrere. Tocca un segnale per vedere grafico e pulsanti. Nuovo avviso quando il prezzo va contro il segnale. Il controllo orario ora parte puntuale anche col telefono a riposo.",
+  "apk": "Segnali-2.5.apk",
+  "sha256": "fad291de91cc9a329bd2522100b4fc497982ea7e7e9a1bd018e23fcf8438843a"
 }
