@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "2.3",
-  "notes": "Il prezzo attuale dei segnali in corso ora è quello di adesso (prima era quello dell'ultima candela chiusa, anche di un'ora fa) e si aggiorna ogni minuto mentre l'app è aperta. Accanto vedi l'orario dell'ultimo aggiornamento.",
-  "apk": "Segnali-2.3.apk",
-  "sha256": "1595c3ec569d64fc05f6340eecd13955b54a99d62e03ef2bee6fd12a2ffa71d1"
+  "versionCode": 15,
+  "versionName": "2.4",
+  "notes": "Il prezzo attuale dei segnali in corso ora è quello di adesso e si aggiorna ogni minuto mentre l'app è aperta, con l'orario accanto. L'app cerca i nuovi aggiornamenti più spesso.",
+  "apk": "Segnali-2.4.apk",
+  "sha256": "98b776e43743a5d73eeeecbd92eed3e98ebc9b52e480c3d190db6741ae18bd5f"
 }
