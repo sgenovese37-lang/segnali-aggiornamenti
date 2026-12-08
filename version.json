@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "2.6.1",
-  "notes": "Aggiornamenti più affidabili: l'app controlla due fonti, scarica da tre link di riserva, ti ricorda l'aggiornamento finché non lo installi e, se serve, puoi scaricarlo dal browser.",
-  "apk": "Segnali-2.6.1.apk",
-  "sha256": "69b8075cc98ade67e033a4370b3d48e37443df212f4b08df32b9a0aeb2ea61d9"
+  "versionCode": 19,
+  "versionName": "2.6.2",
+  "notes": "Ora ogni segnale è indicato come SEGNALE LONG o SEGNALE SHORT, nell'app, nelle notifiche e nel widget. Include anche il filmato d'apertura, niente ETF e aggiornamenti più affidabili.",
+  "apk": "Segnali-2.6.2.apk",
+  "sha256": "bfb40747d6684f2eb1d9169218db62fb22374990c1da7c0b70aacf6e3c033e4c"
 }
