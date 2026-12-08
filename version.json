@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "2.6.6",
-  "notes": "Nuovo in Impostazioni: massimo di segnali al giorno (3, 5, 8 o senza limite, predefinito 5). Se l'app ne trova di più ti manda solo i più forti. Vedi anche quanti ne sono arrivati oggi e negli ultimi 7 giorni.",
-  "apk": "Segnali-2.6.6.apk",
-  "sha256": "dc6476adc71c07b84e8e910928894a3f3588abddc265a75a4a6d61a1132a441c"
+  "versionCode": 24,
+  "versionName": "2.6.7",
+  "notes": "Importi in USDT. Per ogni segnale: leva massima consigliata e tabella 'con 50 USDT di margine a leva 3x/5x/10x/15x/20x' con guadagno, perdita e avviso liquidazione.",
+  "apk": "Segnali-2.6.7.apk",
+  "sha256": "598bf0a93017984c2fbcddb6a36adbf18bf5c8d442bbc8bae01449a921bfb377"
 }
