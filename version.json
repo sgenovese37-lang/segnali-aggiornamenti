@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "2.6.4",
-  "notes": "Corretto il lampeggio dei loghi: l'app ora ridisegna solo i segnali che cambiano davvero (più fluida e meno batteria).",
-  "apk": "Segnali-2.6.4.apk",
-  "sha256": "b89f30abb6c3597492d42dc98cb1858def3817e13dec63ce2efebb595b023ee5"
+  "versionCode": 22,
+  "versionName": "2.6.5",
+  "notes": "Nuovo: trascina la pagina verso il basso (quando sei in cima) per aggiornare subito i prezzi dei segnali in corso.",
+  "apk": "Segnali-2.6.5.apk",
+  "sha256": "bde7176cdb00b8415881d7eda0eec9f1262db7226f441f3edc162d2f323f6f08"
 }
