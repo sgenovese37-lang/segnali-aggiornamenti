@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "2.1",
-  "notes": "I segnali non più validi spariscono da soli. Prezzo attuale aggiornato appena apri l'app. Molta meno batteria e meno dati: si scaricano solo le candele nuove e la verifica storica dei mercati automatici si fa in Wi-Fi.",
-  "apk": "Segnali-2.1.apk",
-  "sha256": "699066c799248b94ce4ce88ae38f5d2ccc51051bd697a1a9bfd66e4c23bd6ac0"
+  "versionCode": 13,
+  "versionName": "2.2",
+  "notes": "Ogni segnale notificato compare subito nell'app (anche mentre controlla il mercato). Niente più notifiche doppie sullo stesso mercato e direzione.",
+  "apk": "Segnali-2.2.apk",
+  "sha256": "ce0f9ef445f64c8f213558febdb2725b4289bcfcaa28f3edb510e9c43149bf6f"
 }
