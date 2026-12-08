@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "2.6.3",
-  "notes": "Bitunix è ora la fonte principale: i segnali sono calcolati sugli stessi prezzi a cui operi. Se Bitunix non risponde l'app usa da sola le fonti di riserva. Il primo controllo dopo l'aggiornamento è più lungo (riscarica i dati da Bitunix).",
-  "apk": "Segnali-2.6.3.apk",
-  "sha256": "1816eec12071799d24f71df8b069831e3154948632daaf710b369b752f2fc478"
+  "versionCode": 21,
+  "versionName": "2.6.4",
+  "notes": "Corretto il lampeggio dei loghi: l'app ora ridisegna solo i segnali che cambiano davvero (più fluida e meno batteria).",
+  "apk": "Segnali-2.6.4.apk",
+  "sha256": "b89f30abb6c3597492d42dc98cb1858def3817e13dec63ce2efebb595b023ee5"
 }
