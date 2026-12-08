@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "2.6",
-  "notes": "Nuovo filmato d'apertura. Tolti tutti gli ETF. Nella Guida trovi i prossimi aggiornamenti in programma.",
-  "apk": "Segnali-2.6.apk",
-  "sha256": "6aed1f2a87369737933a0a4e129167c5365a4ff21ab7309309cbeb04aab73270"
+  "versionCode": 18,
+  "versionName": "2.6.1",
+  "notes": "Aggiornamenti più affidabili: l'app controlla due fonti, scarica da tre link di riserva, ti ricorda l'aggiornamento finché non lo installi e, se serve, puoi scaricarlo dal browser.",
+  "apk": "Segnali-2.6.1.apk",
+  "sha256": "69b8075cc98ade67e033a4370b3d48e37443df212f4b08df32b9a0aeb2ea61d9"
 }
