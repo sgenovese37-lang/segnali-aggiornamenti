@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "2.2",
-  "notes": "Ogni segnale notificato compare subito nell'app (anche mentre controlla il mercato). Niente più notifiche doppie sullo stesso mercato e direzione.",
-  "apk": "Segnali-2.2.apk",
-  "sha256": "ce0f9ef445f64c8f213558febdb2725b4289bcfcaa28f3edb510e9c43149bf6f"
+  "versionCode": 14,
+  "versionName": "2.3",
+  "notes": "Il prezzo attuale dei segnali in corso ora è quello di adesso (prima era quello dell'ultima candela chiusa, anche di un'ora fa) e si aggiorna ogni minuto mentre l'app è aperta. Accanto vedi l'orario dell'ultimo aggiornamento.",
+  "apk": "Segnali-2.3.apk",
+  "sha256": "1595c3ec569d64fc05f6340eecd13955b54a99d62e03ef2bee6fd12a2ffa71d1"
 }
