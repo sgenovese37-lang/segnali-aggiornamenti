@@ -1,7 +1,7 @@
 {
-  "versionCode": 29,
-  "versionName": "2.6.12",
-  "notes": "Filtri semplificati: da 11 a 3 pulsanti. In corso (si apre qui), Aperti da me, Archivio (chiusi e non più validi), con il numero di segnali accanto.",
-  "apk": "Segnali-2.6.12.apk",
-  "sha256": "b2a9db033b19da58ed99006dc145337b38bac59ef2761016bd850470a486b847"
+  "versionCode": 30,
+  "versionName": "2.6.13",
+  "notes": "Loghi rifatti: per ogni crypto il logo più colorato tra tre raccolte (niente più loghi bianco e nero dove esiste quello a colori), loghi scuri su fondo chiaro, più monete coperte, Berkshire e 6 azioni europee con logo.",
+  "apk": "Segnali-2.6.13.apk",
+  "sha256": "ab1c595edadf461c8c4ddabcbb7e1d8b26d6aaa3ac006dfea8175f017d385a1e"
 }
