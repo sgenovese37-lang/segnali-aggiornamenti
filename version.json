@@ -1,7 +1,7 @@
 {
-  "versionCode": 32,
-  "versionName": "2.6.15",
-  "notes": "Nuovo: Minimo di segnali al giorno (predefinito 2). Se entro le 14 non è arrivato niente, ricevi il migliore tra i segnali scartati per poco (segnato 🟡 Riserva), e così fino a 2 entro le 20. Regolabile in Impostazioni.",
-  "apk": "Segnali-2.6.15.apk",
-  "sha256": "21ceb58829ffdba0b6320791034a9f9b2dbff7cd978901684d3b00f2be47727b"
+  "versionCode": 33,
+  "versionName": "2.6.16",
+  "notes": "Nuovo: 📘 Capire questo segnale. Apri un segnale e tocca il pulsante: ti spiega perché è LONG o SHORT, come può chiudersi a tuo favore, come può andare storto e cosa fare su Bitunix.",
+  "apk": "Segnali-2.6.16.apk",
+  "sha256": "25af30669d7d8863d762585b23d9cd8c71b2a2a739fd4577de647aaeb67d63a0"
 }
