@@ -1,7 +1,7 @@
 {
-  "versionCode": 31,
-  "versionName": "2.6.14",
-  "notes": "Corretto un guasto che poteva far sparire per 24 ore centinaia di mercati dai controlli (dopo un problema di rete o troppe richieste a Bitunix). Velocità delle richieste a Bitunix regolata. Nuovo resoconto di ogni controllo nel riquadro del clima: occasioni trovate, mandate e perché le altre sono state scartate.",
-  "apk": "Segnali-2.6.14.apk",
-  "sha256": "811ccc3e1655aad7d0499b50f4d194810df9f20029b959d1ead91ea89e6919b7"
+  "versionCode": 32,
+  "versionName": "2.6.15",
+  "notes": "Nuovo: Minimo di segnali al giorno (predefinito 2). Se entro le 14 non è arrivato niente, ricevi il migliore tra i segnali scartati per poco (segnato 🟡 Riserva), e così fino a 2 entro le 20. Regolabile in Impostazioni.",
+  "apk": "Segnali-2.6.15.apk",
+  "sha256": "21ceb58829ffdba0b6320791034a9f9b2dbff7cd978901684d3b00f2be47727b"
 }
