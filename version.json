@@ -1,7 +1,7 @@
 {
-  "versionCode": 33,
-  "versionName": "2.6.16",
-  "notes": "Nuovo: 📘 Capire questo segnale. Apri un segnale e tocca il pulsante: ti spiega perché è LONG o SHORT, come può chiudersi a tuo favore, come può andare storto e cosa fare su Bitunix.",
-  "apk": "Segnali-2.6.16.apk",
-  "sha256": "25af30669d7d8863d762585b23d9cd8c71b2a2a739fd4577de647aaeb67d63a0"
+  "versionCode": 34,
+  "versionName": "2.6.17",
+  "notes": "Pulsante per aprire il segnale più grande. I segnali non più validi spariscono del tutto (non vanno in Archivio).",
+  "apk": "Segnali-2.6.17.apk",
+  "sha256": "df54bceb2f2a3c8a5643e5d724123261709ff9fd7c48c54e5b385fa62773d80f"
 }
