@@ -1,7 +1,7 @@
 {
-  "versionCode": 25,
-  "versionName": "2.6.8",
-  "notes": "Nuova grafica: bilancio grande in alto, barra stop → obiettivo con il prezzo che si sposta, mini grafico accanto al prezzo, guadagno/perdita alla leva consigliata su ogni scheda.",
-  "apk": "Segnali-2.6.8.apk",
-  "sha256": "79ba7321120400c4efc4846b078d924c98ad87194fcce69225bc706dcaf009eb"
+  "versionCode": 26,
+  "versionName": "2.6.9",
+  "notes": "Il riquadro in alto ora dice chiaramente: 'Se avessi seguito tutti i segnali' (non sono soldi tuoi) e mostra a parte le tue posizioni segnate come aperte.",
+  "apk": "Segnali-2.6.9.apk",
+  "sha256": "3c5b98969d76f25085f93f4c7c72b391c09f0d3dfae9053aa158eb5b1140441e"
 }
