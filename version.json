@@ -1,7 +1,7 @@
 {
-  "versionCode": 30,
-  "versionName": "2.6.13",
-  "notes": "Loghi rifatti: per ogni crypto il logo più colorato tra tre raccolte (niente più loghi bianco e nero dove esiste quello a colori), loghi scuri su fondo chiaro, più monete coperte, Berkshire e 6 azioni europee con logo.",
-  "apk": "Segnali-2.6.13.apk",
-  "sha256": "ab1c595edadf461c8c4ddabcbb7e1d8b26d6aaa3ac006dfea8175f017d385a1e"
+  "versionCode": 31,
+  "versionName": "2.6.14",
+  "notes": "Corretto un guasto che poteva far sparire per 24 ore centinaia di mercati dai controlli (dopo un problema di rete o troppe richieste a Bitunix). Velocità delle richieste a Bitunix regolata. Nuovo resoconto di ogni controllo nel riquadro del clima: occasioni trovate, mandate e perché le altre sono state scartate.",
+  "apk": "Segnali-2.6.14.apk",
+  "sha256": "811ccc3e1655aad7d0499b50f4d194810df9f20029b959d1ead91ea89e6919b7"
 }
