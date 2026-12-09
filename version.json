@@ -1,7 +1,7 @@
 {
-  "versionCode": 28,
-  "versionName": "2.6.11",
-  "notes": "In alto ora c'è solo IL TUO SALDO: conta solo le posizioni che segni con 'L'ho aperta' (se non apri niente resta 0). Il 'se avessi seguito tutti i segnali' è nel pulsante 📊 Risultati dei segnali. Stesso cambio nel widget e nel riepilogo settimanale.",
-  "apk": "Segnali-2.6.11.apk",
-  "sha256": "3fa5e7d9a728d7008c40a9d5d8e1521952060acbfc613345a5b6219483e78122"
+  "versionCode": 29,
+  "versionName": "2.6.12",
+  "notes": "Filtri semplificati: da 11 a 3 pulsanti. In corso (si apre qui), Aperti da me, Archivio (chiusi e non più validi), con il numero di segnali accanto.",
+  "apk": "Segnali-2.6.12.apk",
+  "sha256": "b2a9db033b19da58ed99006dc145337b38bac59ef2761016bd850470a486b847"
 }
