@@ -1,7 +1,7 @@
 {
-  "versionCode": 27,
-  "versionName": "2.6.10",
-  "notes": "Nuovo: Clima di mercato. Sotto il riquadro in alto vedi se crypto e azioni sono in salita, in discesa, in risalita o miste, e quindi se aspettarti LONG, SHORT o pochi segnali. Toccalo per i dettagli.",
-  "apk": "Segnali-2.6.10.apk",
-  "sha256": "00049cbf08b5cdbe52bffa3c146cd67458109daf1147bfbf712b14375f367a6d"
+  "versionCode": 28,
+  "versionName": "2.6.11",
+  "notes": "In alto ora c'è solo IL TUO SALDO: conta solo le posizioni che segni con 'L'ho aperta' (se non apri niente resta 0). Il 'se avessi seguito tutti i segnali' è nel pulsante 📊 Risultati dei segnali. Stesso cambio nel widget e nel riepilogo settimanale.",
+  "apk": "Segnali-2.6.11.apk",
+  "sha256": "3fa5e7d9a728d7008c40a9d5d8e1521952060acbfc613345a5b6219483e78122"
 }
