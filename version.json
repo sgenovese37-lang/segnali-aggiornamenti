@@ -1,7 +1,7 @@
 {
-  "versionCode": 26,
-  "versionName": "2.6.9",
-  "notes": "Il riquadro in alto ora dice chiaramente: 'Se avessi seguito tutti i segnali' (non sono soldi tuoi) e mostra a parte le tue posizioni segnate come aperte.",
-  "apk": "Segnali-2.6.9.apk",
-  "sha256": "3c5b98969d76f25085f93f4c7c72b391c09f0d3dfae9053aa158eb5b1140441e"
+  "versionCode": 27,
+  "versionName": "2.6.10",
+  "notes": "Nuovo: Clima di mercato. Sotto il riquadro in alto vedi se crypto e azioni sono in salita, in discesa, in risalita o miste, e quindi se aspettarti LONG, SHORT o pochi segnali. Toccalo per i dettagli.",
+  "apk": "Segnali-2.6.10.apk",
+  "sha256": "00049cbf08b5cdbe52bffa3c146cd67458109daf1147bfbf712b14375f367a6d"
 }
