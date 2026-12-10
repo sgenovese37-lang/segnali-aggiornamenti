@@ -1,7 +1,7 @@
 {
-  "versionCode": 40,
-  "versionName": "2.7.5",
-  "notes": "Scorri a destra/sinistra tra In corso, Aperti da me e Archivio. L'Archivio tiene solo i segnali vinti. Le cripto si mandano solo con i dati del contratto Bitunix (niente più segnali 'Osservazione' su cripto).",
-  "apk": "Segnali-2.7.5.apk",
-  "sha256": "aeac62d18d6aabd449300a8fcddc52be3e8c66fd5d44e5bc18573cbd0e8e3a1c"
+  "versionCode": 41,
+  "versionName": "2.7.6",
+  "notes": "In ogni segnale: 'Scrivi quanto hai messo' (margine USDT, leva e prezzo d'ingresso): il tuo saldo usa i tuoi numeri reali.",
+  "apk": "Segnali-2.7.6.apk",
+  "sha256": "52588dc95364365dbd5e966ba4b8b047d122b69a80ce627171560b6e7d9f5cb3"
 }
