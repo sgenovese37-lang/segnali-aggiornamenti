@@ -1,7 +1,7 @@
 {
-  "versionCode": 39,
-  "versionName": "2.7.4",
-  "notes": "I segnali non più validi (mai entrati nella zona) spariscono del tutto: dall'elenco, dall'Archivio e dalle notifiche. Restano solo come numero nel Diario simulato.",
-  "apk": "Segnali-2.7.4.apk",
-  "sha256": "22581e293e0836a3c55bb198d4cf198f6ef37b2667f34aff75f90dce1fbea8b5"
+  "versionCode": 40,
+  "versionName": "2.7.5",
+  "notes": "Scorri a destra/sinistra tra In corso, Aperti da me e Archivio. L'Archivio tiene solo i segnali vinti. Le cripto si mandano solo con i dati del contratto Bitunix (niente più segnali 'Osservazione' su cripto).",
+  "apk": "Segnali-2.7.5.apk",
+  "sha256": "aeac62d18d6aabd449300a8fcddc52be3e8c66fd5d44e5bc18573cbd0e8e3a1c"
 }
