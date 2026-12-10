@@ -1,7 +1,7 @@
 {
-  "versionCode": 37,
-  "versionName": "2.7.2",
-  "notes": "Esclusi anche i contratti su indici ed ETF in forma di token (es. SPXXUSDT, NAS100, US30): solo criptovalute e azioni.",
-  "apk": "Segnali-2.7.2.apk",
-  "sha256": "ff1f36050771cc997209999c5cca0eaad407fa97491f8f7bd7fda404fe915633"
+  "versionCode": 38,
+  "versionName": "2.7.3",
+  "notes": "Tabella delle leve più chiara: metti sempre e solo il tuo margine (es. 50 USDT); il 'valore su Bitunix' è l'effetto della leva, non lo paghi tu.",
+  "apk": "Segnali-2.7.3.apk",
+  "sha256": "77f6e213591933cc77931da1fd4284387eface0520d277079820b60f7ecf6118"
 }
