@@ -1,7 +1,7 @@
 {
-  "versionCode": 38,
-  "versionName": "2.7.3",
-  "notes": "Tabella delle leve più chiara: metti sempre e solo il tuo margine (es. 50 USDT); il 'valore su Bitunix' è l'effetto della leva, non lo paghi tu.",
-  "apk": "Segnali-2.7.3.apk",
-  "sha256": "77f6e213591933cc77931da1fd4284387eface0520d277079820b60f7ecf6118"
+  "versionCode": 39,
+  "versionName": "2.7.4",
+  "notes": "I segnali non più validi (mai entrati nella zona) spariscono del tutto: dall'elenco, dall'Archivio e dalle notifiche. Restano solo come numero nel Diario simulato.",
+  "apk": "Segnali-2.7.4.apk",
+  "sha256": "22581e293e0836a3c55bb198d4cf198f6ef37b2667f34aff75f90dce1fbea8b5"
 }
