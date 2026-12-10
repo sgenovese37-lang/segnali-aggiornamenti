@@ -1,7 +1,7 @@
 {
-  "versionCode": 34,
-  "versionName": "2.6.17",
-  "notes": "Pulsante per aprire il segnale più grande. I segnali non più validi spariscono del tutto (non vanno in Archivio).",
-  "apk": "Segnali-2.6.17.apk",
-  "sha256": "df54bceb2f2a3c8a5643e5d724123261709ff9fd7c48c54e5b385fa62773d80f"
+  "versionCode": 35,
+  "versionName": "2.7.0",
+  "notes": "Motore più affidabile: segnale, ingresso e posizione separati. Diario simulato con ingresso solo nella zona dopo l'invio, 'Mai entrato' ed esiti ambigui in Archivio con il motivo, costi inclusi, due gestioni a confronto, verifica storica su periodi successivi. Leva dello scenario e perdita allo stop in evidenza. Minimo giornaliero spento.",
+  "apk": "Segnali-2.7.0.apk",
+  "sha256": "86719d6a4e097582dbbfaea8712fe52d8be6c64a29d5cbba2dab756071c5321a"
 }
