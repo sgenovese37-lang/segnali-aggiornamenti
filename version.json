@@ -1,7 +1,7 @@
 {
-  "versionCode": 35,
-  "versionName": "2.7.0",
-  "notes": "Motore più affidabile: segnale, ingresso e posizione separati. Diario simulato con ingresso solo nella zona dopo l'invio, 'Mai entrato' ed esiti ambigui in Archivio con il motivo, costi inclusi, due gestioni a confronto, verifica storica su periodi successivi. Leva dello scenario e perdita allo stop in evidenza. Minimo giornaliero spento.",
-  "apk": "Segnali-2.7.0.apk",
-  "sha256": "86719d6a4e097582dbbfaea8712fe52d8be6c64a29d5cbba2dab756071c5321a"
+  "versionCode": 36,
+  "versionName": "2.7.1",
+  "notes": "Niente più segnali su ETF: esclusi anche i contratti Bitunix su ETF (es. SPYUSDT, QQQUSDT). Perdita massima per operazione (predefinita 20 USDT): l'app ti dice la leva da usare su Bitunix per non perdere più di così allo stop. Nuova guida passo per passo: Guida → Come impostare su Bitunix.",
+  "apk": "Segnali-2.7.1.apk",
+  "sha256": "280d6e27e772208c07eb993ee228cf589cc033b23299411eb4ebba1dd41040a5"
 }
