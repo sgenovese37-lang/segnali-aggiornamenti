@@ -1,7 +1,7 @@
 {
-  "versionCode": 41,
-  "versionName": "2.7.6",
-  "notes": "In ogni segnale: 'Scrivi quanto hai messo' (margine USDT, leva e prezzo d'ingresso): il tuo saldo usa i tuoi numeri reali.",
-  "apk": "Segnali-2.7.6.apk",
-  "sha256": "52588dc95364365dbd5e966ba4b8b047d122b69a80ce627171560b6e7d9f5cb3"
+  "versionCode": 42,
+  "versionName": "2.8.0",
+  "notes": "Più affidabilità: niente cripto poco scambiate, controllo dei dati, modalità precisione più severa, filtri Bitcoin e volatilità verificati sullo storico, massimo 2 segnali nella stessa direzione, mercato a riposo dopo 3 stop, modalità prudente. Azioni dai prezzi del contratto Bitunix: niente più segnali in Osservazione.",
+  "apk": "Segnali-2.8.0.apk",
+  "sha256": "98b3560bd0440b2fc4f41b54f583cd91d4f8a819fdf9560e21f01698746b3097"
 }
