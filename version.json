@@ -1,7 +1,7 @@
 {
-  "versionCode": 36,
-  "versionName": "2.7.1",
-  "notes": "Niente più segnali su ETF: esclusi anche i contratti Bitunix su ETF (es. SPYUSDT, QQQUSDT). Perdita massima per operazione (predefinita 20 USDT): l'app ti dice la leva da usare su Bitunix per non perdere più di così allo stop. Nuova guida passo per passo: Guida → Come impostare su Bitunix.",
-  "apk": "Segnali-2.7.1.apk",
-  "sha256": "280d6e27e772208c07eb993ee228cf589cc033b23299411eb4ebba1dd41040a5"
+  "versionCode": 37,
+  "versionName": "2.7.2",
+  "notes": "Esclusi anche i contratti su indici ed ETF in forma di token (es. SPXXUSDT, NAS100, US30): solo criptovalute e azioni.",
+  "apk": "Segnali-2.7.2.apk",
+  "sha256": "ff1f36050771cc997209999c5cca0eaad407fa97491f8f7bd7fda404fe915633"
 }
