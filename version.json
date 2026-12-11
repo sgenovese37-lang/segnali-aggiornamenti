@@ -1,7 +1,7 @@
 {
-  "versionCode": 53,
-  "versionName": "3.0.8",
-  "notes": "Il BOT ha un conto virtuale da 182,88 USDT. Prova ingressi limite, una posizione alla volta, margini selezionabili da 50 a 100 USDT e una soglia di rischio stimato di 25 USDT.",
-  "apk": "Segnali-3.0.8.apk",
-  "sha256": "8136dac417491540c25947dd68c17fed432081d8be4d7c8a363970a7b9c24fb8"
+  "versionCode": 54,
+  "versionName": "3.0.9",
+  "notes": "Il tasto e il gesto Indietro di Android ora chiudono i pannelli aperti e tornano alla scheda precedente.",
+  "apk": "Segnali-3.0.9.apk",
+  "sha256": "de5f9be8e4ecd2566025e006ded38461ca4ba1d3eae13310add075a6bb74e2af"
 }
