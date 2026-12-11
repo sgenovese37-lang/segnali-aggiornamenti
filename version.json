@@ -1,7 +1,7 @@
 {
-  "versionCode": 45,
-  "versionName": "3.0",
-  "notes": "Filtro sul trend giornaliero, pausa per le notizie configurabile, trailing stop nel Diario dopo l’obiettivo intermedio e backtest con più storico, commissioni e slittamento Bitunix.",
-  "apk": "Segnali-3.0.apk",
-  "sha256": "7367610ed30dad38b79f28a2ebcefa028aab2ed25adbc5188cf080343e126189"
+  "versionCode": 46,
+  "versionName": "3.0.1",
+  "notes": "Scegli criptovalute e azioni preferite con le spunte. Puoi cercare un simbolo e sfogliare gli elenchi da 25, 50, 100 o 150 mercati.",
+  "apk": "Segnali-3.0.1.apk",
+  "sha256": "e2a3d42fd4e60301e3334daf3bfd598139f6fcf1243e1cea052789a82ab292bc"
 }
