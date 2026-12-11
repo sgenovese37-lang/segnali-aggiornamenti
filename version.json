@@ -1,7 +1,7 @@
 {
-  "versionCode": 47,
-  "versionName": "3.0.2",
-  "notes": "Due schermate separate per criptovalute e azioni. Cerca per nome o simbolo, spunta i mercati che vuoi seguire e salva ogni elenco separatamente.",
-  "apk": "Segnali-3.0.2.apk",
-  "sha256": "2cee3a8bacd7114828e3c7d5c74269f23082755981ed428597553de26d7d8878"
+  "versionCode": 48,
+  "versionName": "3.0.3",
+  "notes": "Elenchi separati con nomi per esteso. Il catalogo cripto mostra solo mercati identificati come criptovalute ed esclude i contratti azionari.",
+  "apk": "Segnali-3.0.3.apk",
+  "sha256": "b5b52718f1499c7ca2d387a054f88fa117f788ae729d7c44b19624e9d542052a"
 }
