@@ -1,7 +1,7 @@
 {
-  "versionCode": 58,
-  "versionName": "3.0.13",
-  "notes": "Il pulsante per il funzionamento in background apre le informazioni Android di Segnali. Su Samsung puoi entrare in Batteria e scegliere Senza restrizioni.",
-  "apk": "Segnali-3.0.13.apk",
-  "sha256": "02860ccd6cac65c98e76d5b1779ac7979a5f5c0d7c7a54f8ffa74b19bdcefe64"
+  "versionCode": 59,
+  "versionName": "3.0.14",
+  "notes": "Quando tornano disponibili le candele Bitunix, Segnali rivaluta le occasioni ancora valide salvate durante l'interruzione.",
+  "apk": "Segnali-3.0.14.apk",
+  "sha256": "b9342c18fc4ba22f16f64b57e0e06a3df04e1b088d52894f7fef9a9ec2b79d9e"
 }
