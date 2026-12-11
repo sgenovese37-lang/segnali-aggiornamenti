@@ -1,7 +1,7 @@
 {
-  "versionCode": 42,
-  "versionName": "2.8.0",
-  "notes": "Più affidabilità: niente cripto poco scambiate, controllo dei dati, modalità precisione più severa, filtri Bitcoin e volatilità verificati sullo storico, massimo 2 segnali nella stessa direzione, mercato a riposo dopo 3 stop, modalità prudente. Azioni dai prezzi del contratto Bitunix: niente più segnali in Osservazione.",
-  "apk": "Segnali-2.8.0.apk",
-  "sha256": "98b3560bd0440b2fc4f41b54f583cd91d4f8a819fdf9560e21f01698746b3097"
+  "versionCode": 43,
+  "versionName": "2.8.1",
+  "notes": "Prezzo delle azioni da Bitunix: si aggiorna anche quando la borsa USA è chiusa. Elenco dei contratti Bitunix scaricato subito. Avviso 'Borsa USA chiusa' per le azioni senza contratto.",
+  "apk": "Segnali-2.8.1.apk",
+  "sha256": "1e64340231a805f7c8280d1bd04c190a9b5cc38d16a154abff2dbdc4dda8a745"
 }
