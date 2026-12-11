@@ -1,7 +1,7 @@
 {
-  "versionCode": 50,
-  "versionName": "3.0.5",
-  "notes": "Contatori delle preferite corretti, pulsante Rimuovi tutte in entrambi gli elenchi e possibilità di salvare liste vuote. Rimossi i titoli di Borsa Italiana.",
-  "apk": "Segnali-3.0.5.apk",
-  "sha256": "ad0a85fb493f7cdcabb708ee94e7c9dbe2462bdec08ea99c5998e9d4175d97a9"
+  "versionCode": 51,
+  "versionName": "3.0.6",
+  "notes": "Nuovo pulsante BOT nella scheda Segnali. Puoi avviare e sospendere la simulazione e vedere nel registro i nuovi segnali, gli ingressi simulati e i loro esiti. La simulazione non invia ordini.",
+  "apk": "Segnali-3.0.6.apk",
+  "sha256": "be243b31de87a0ff4ed5f6d4c037c7264cddcfa29091c6468531d4e47d8f780e"
 }
