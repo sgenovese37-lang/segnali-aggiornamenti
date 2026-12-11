@@ -1,7 +1,7 @@
 {
-  "versionCode": 51,
-  "versionName": "3.0.6",
-  "notes": "Nuovo pulsante BOT nella scheda Segnali. Puoi avviare e sospendere la simulazione e vedere nel registro i nuovi segnali, gli ingressi simulati e i loro esiti. La simulazione non invia ordini.",
-  "apk": "Segnali-3.0.6.apk",
-  "sha256": "be243b31de87a0ff4ed5f6d4c037c7264cddcfa29091c6468531d4e47d8f780e"
+  "versionCode": 52,
+  "versionName": "3.0.7",
+  "notes": "Il pulsante BOT è ora nella barra di navigazione in basso, accanto a Impostazioni.",
+  "apk": "Segnali-3.0.7.apk",
+  "sha256": "7bbebcfe53d2ce267eb842cf177c64e49c35faaa7034392504b2747b8904f5a9"
 }
