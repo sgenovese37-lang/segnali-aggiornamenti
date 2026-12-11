@@ -1,7 +1,7 @@
 {
-  "versionCode": 48,
-  "versionName": "3.0.3",
-  "notes": "Elenchi separati con nomi per esteso. Il catalogo cripto mostra solo mercati identificati come criptovalute ed esclude i contratti azionari.",
-  "apk": "Segnali-3.0.3.apk",
-  "sha256": "b5b52718f1499c7ca2d387a054f88fa117f788ae729d7c44b19624e9d542052a"
+  "versionCode": 49,
+  "versionName": "3.0.4",
+  "notes": "SpaceX (SPCX) è ora selezionabile nell’elenco Azioni.",
+  "apk": "Segnali-3.0.4.apk",
+  "sha256": "2a6775bcf86bef4a5b8bdd5d3a06b84a1730823ee6d57b9ca72b2cdbb2e75946"
 }
