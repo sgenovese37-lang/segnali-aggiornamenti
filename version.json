@@ -1,7 +1,7 @@
 {
-  "versionCode": 56,
-  "versionName": "3.0.11",
-  "notes": "Schede più compatte con stato del BOT simulato. Il registro completo resta nel pannello BOT. Cronologia e leva sono consultabili nei dettagli del segnale.",
-  "apk": "Segnali-3.0.11.apk",
-  "sha256": "f033d35ce311f9aa9e4d8c94b565905f56389d51275337b956533c9406c17ff6"
+  "versionCode": 57,
+  "versionName": "3.0.12",
+  "notes": "Con Segnali in primo piano i prezzi delle cripto in corso si aggiornano automaticamente ogni 5 secondi circa. Nei dettagli trovi fonte, orario con i secondi e indicazione delle quotazioni precedenti.",
+  "apk": "Segnali-3.0.12.apk",
+  "sha256": "ca5d9249cdb16e09a82c22c28a0070e42bada9ee9b3503ab11c2abfb93fed1cc"
 }
