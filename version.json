@@ -1,7 +1,7 @@
 {
-  "versionCode": 46,
-  "versionName": "3.0.1",
-  "notes": "Scegli criptovalute e azioni preferite con le spunte. Puoi cercare un simbolo e sfogliare gli elenchi da 25, 50, 100 o 150 mercati.",
-  "apk": "Segnali-3.0.1.apk",
-  "sha256": "e2a3d42fd4e60301e3334daf3bfd598139f6fcf1243e1cea052789a82ab292bc"
+  "versionCode": 47,
+  "versionName": "3.0.2",
+  "notes": "Due schermate separate per criptovalute e azioni. Cerca per nome o simbolo, spunta i mercati che vuoi seguire e salva ogni elenco separatamente.",
+  "apk": "Segnali-3.0.2.apk",
+  "sha256": "2cee3a8bacd7114828e3c7d5c74269f23082755981ed428597553de26d7d8878"
 }
