@@ -1,7 +1,7 @@
 {
-  "versionCode": 55,
-  "versionName": "3.0.10",
-  "notes": "In Impostazioni puoi scegliere Ombra blu, Aurora, Grafico fantasma o lo sfondo originale. La scelta resta salvata.",
-  "apk": "Segnali-3.0.10.apk",
-  "sha256": "eaef5ab9c128472d18558cf547b22e7f3630123298c8cdd8940c027b081b6287"
+  "versionCode": 56,
+  "versionName": "3.0.11",
+  "notes": "Schede più compatte con stato del BOT simulato. Il registro completo resta nel pannello BOT. Cronologia e leva sono consultabili nei dettagli del segnale.",
+  "apk": "Segnali-3.0.11.apk",
+  "sha256": "f033d35ce311f9aa9e4d8c94b565905f56389d51275337b956533c9406c17ff6"
 }
