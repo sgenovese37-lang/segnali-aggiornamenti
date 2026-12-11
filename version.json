@@ -1,7 +1,7 @@
 {
-  "versionCode": 54,
-  "versionName": "3.0.9",
-  "notes": "Il tasto e il gesto Indietro di Android ora chiudono i pannelli aperti e tornano alla scheda precedente.",
-  "apk": "Segnali-3.0.9.apk",
-  "sha256": "de5f9be8e4ecd2566025e006ded38461ca4ba1d3eae13310add075a6bb74e2af"
+  "versionCode": 55,
+  "versionName": "3.0.10",
+  "notes": "In Impostazioni puoi scegliere Ombra blu, Aurora, Grafico fantasma o lo sfondo originale. La scelta resta salvata.",
+  "apk": "Segnali-3.0.10.apk",
+  "sha256": "eaef5ab9c128472d18558cf547b22e7f3630123298c8cdd8940c027b081b6287"
 }
