@@ -1,7 +1,7 @@
 {
-  "versionCode": 57,
-  "versionName": "3.0.12",
-  "notes": "Con Segnali in primo piano i prezzi delle cripto in corso si aggiornano automaticamente ogni 5 secondi circa. Nei dettagli trovi fonte, orario con i secondi e indicazione delle quotazioni precedenti.",
-  "apk": "Segnali-3.0.12.apk",
-  "sha256": "ca5d9249cdb16e09a82c22c28a0070e42bada9ee9b3503ab11c2abfb93fed1cc"
+  "versionCode": 58,
+  "versionName": "3.0.13",
+  "notes": "Il pulsante per il funzionamento in background apre le informazioni Android di Segnali. Su Samsung puoi entrare in Batteria e scegliere Senza restrizioni.",
+  "apk": "Segnali-3.0.13.apk",
+  "sha256": "02860ccd6cac65c98e76d5b1779ac7979a5f5c0d7c7a54f8ffa74b19bdcefe64"
 }
