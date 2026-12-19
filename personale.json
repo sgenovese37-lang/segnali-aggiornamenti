@@ -1,9 +1,9 @@
 {
-  "versionCode": 191,
-  "versionName": "6.0.96",
-  "apk": "Segnali-191-unsigned.apk",
-  "sha256": "4345474b4611f41d06b658cd65a3a5ce3eeb18455431e72f21061ba2d8ebf713",
+  "versionCode": 192,
+  "versionName": "6.0.97",
+  "apk": "Segnali-192-unsigned.apk",
+  "sha256": "56684b77beb484f6a95f6ad8bf887c4ceac0dc162b2baffc76cf237fb8e8a896",
   "firmaLocale": true,
-  "proof": "MEYCIQDr/Qm7hhOvTJ1rx2cPq28hvfHV53H42wNo7Rls/SxOuAIhAK0oxMHwzsDu78K5sWRyBEjyHZ92uAqNEGDHh5cQpc81",
-  "notes": "Radar Cloud 24/7 · Top 150, filtri per anomalia e grafici dell’ultima ora. Solo simulazione, segnali reali invariati."
+  "proof": "MEUCIQDRYQWMFigZvRX64x06dSkg7jFIhYvKjCSAHbgQQ4P7GAIgSrlicAqMi2LteEtFqZ+P68UnNpMe2xb9fyIiUgLQUUs=",
+  "notes": "Analisi → Laboratorio Cloud. Tre strategie simulate, Radar più leggero e chiusure BTC dal Cloud. Segnali reali invariati."
 }
