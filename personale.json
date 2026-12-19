@@ -1,9 +1,9 @@
 {
-  "versionCode": 190,
-  "versionName": "6.0.95",
-  "apk": "Segnali-190-unsigned.apk",
-  "sha256": "385d4209f56aef0c34797128951943cee56654bc19aa95a52ed75925c2d533aa",
+  "versionCode": 191,
+  "versionName": "6.0.96",
+  "apk": "Segnali-191-unsigned.apk",
+  "sha256": "4345474b4611f41d06b658cd65a3a5ce3eeb18455431e72f21061ba2d8ebf713",
   "firmaLocale": true,
-  "proof": "MEUCIQDuRp2o/1ibLYqptGouNYjchz+Kb+3erOVKX8oA446YewIgXNcxAZIfXRtEapcv5k/1q5m4DwKMHcFaHbjF6j1tJlE=",
-  "notes": "Stato della firma integrata più chiaro. Autorizza la firma sul telefono e conferma con Android."
+  "proof": "MEYCIQDr/Qm7hhOvTJ1rx2cPq28hvfHV53H42wNo7Rls/SxOuAIhAK0oxMHwzsDu78K5sWRyBEjyHZ92uAqNEGDHh5cQpc81",
+  "notes": "Radar Cloud 24/7 · Top 150, filtri per anomalia e grafici dell’ultima ora. Solo simulazione, segnali reali invariati."
 }
