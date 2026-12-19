@@ -1,8 +1,9 @@
 {
-  "versionCode": 188,
-  "versionName": "6.0.93",
-  "apk": "Segnali-188-unsigned.apk",
-  "sha256": "cd18888a984f6a9ead7bbbe8561a091cc145c4ba77a2a30d4b914db16d357ccb",
+  "versionCode": 189,
+  "versionName": "6.0.94",
+  "apk": "Segnali-189-unsigned.apk",
+  "sha256": "d50b707b5fc4f12e67a78592cf43891269c894323144792aa4d2df828bcb3620",
   "firmaLocale": true,
-  "notes": "Stato e avvisi Cloud nelle impostazioni. Verifica l’impronta ricevuta separatamente prima di firmare."
+  "proof": "MEUCIQCUy0blqdAm/bBz5ZpoDqzKFlaiYq+is0v4xHJu5wdDewIgW+YlhfPtiAaL811e6Gar6OWK2QeXLCdIllPB+4pzBJk=",
+  "notes": "Firma integrata in SEGNALI. Usa ancora la firma precedente per questa installazione, poi configura la firma nelle impostazioni."
 }
