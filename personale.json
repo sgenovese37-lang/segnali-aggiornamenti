@@ -1,9 +1,9 @@
 {
-  "versionCode": 193,
-  "versionName": "6.0.98",
-  "apk": "Segnali-193-unsigned.apk",
-  "sha256": "6a6e0bd44a78cad4c62b8d806809124076493ac7f23ce657525417b00bb600f2",
+  "versionCode": 194,
+  "versionName": "6.0.99",
+  "apk": "Segnali-194-unsigned.apk",
+  "sha256": "aa5807d71ef12415a8acfcf351113565de4389c8e92e94f36ace00869c456991",
   "firmaLocale": true,
-  "proof": "MEUCICBiM5admAztdIXaN0IKr6p4bI5RRTErXEJkywZ3+l1kAiEAkKb0Sg/CgMFdqNiY0yS16zo1X5iKoHD9Cms4oZ83UCM=",
-  "notes": "Home → Cloud. Radar e backup R2 hanno stati e orari separati. Segnali reali invariati."
+  "proof": "MEQCIC88DBhTva3eHQasLxFC/gZJ51XONuMik1YcTcAT3HDtAiB3lLbR8xaKlMcbJ43jfPqCP02CaDDP8uKtstxE92QvEQ==",
+  "notes": "Home → Cloud. Dettaglio mercati e soglia volume. Verifica diretta della chiusura BTC Binance Futures quando manca sul Cloud. Regole dei segnali invariate."
 }
