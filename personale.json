@@ -1,9 +1,9 @@
 {
-  "versionCode": 192,
-  "versionName": "6.0.97",
-  "apk": "Segnali-192-unsigned.apk",
-  "sha256": "56684b77beb484f6a95f6ad8bf887c4ceac0dc162b2baffc76cf237fb8e8a896",
+  "versionCode": 193,
+  "versionName": "6.0.98",
+  "apk": "Segnali-193-unsigned.apk",
+  "sha256": "6a6e0bd44a78cad4c62b8d806809124076493ac7f23ce657525417b00bb600f2",
   "firmaLocale": true,
-  "proof": "MEUCIQDRYQWMFigZvRX64x06dSkg7jFIhYvKjCSAHbgQQ4P7GAIgSrlicAqMi2LteEtFqZ+P68UnNpMe2xb9fyIiUgLQUUs=",
-  "notes": "Analisi → Laboratorio Cloud. Tre strategie simulate, Radar più leggero e chiusure BTC dal Cloud. Segnali reali invariati."
+  "proof": "MEUCICBiM5admAztdIXaN0IKr6p4bI5RRTErXEJkywZ3+l1kAiEAkKb0Sg/CgMFdqNiY0yS16zo1X5iKoHD9Cms4oZ83UCM=",
+  "notes": "Home → Cloud. Radar e backup R2 hanno stati e orari separati. Segnali reali invariati."
 }
