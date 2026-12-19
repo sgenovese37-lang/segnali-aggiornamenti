@@ -1,9 +1,9 @@
 {
-  "versionCode": 189,
-  "versionName": "6.0.94",
-  "apk": "Segnali-189-unsigned.apk",
-  "sha256": "d50b707b5fc4f12e67a78592cf43891269c894323144792aa4d2df828bcb3620",
+  "versionCode": 190,
+  "versionName": "6.0.95",
+  "apk": "Segnali-190-unsigned.apk",
+  "sha256": "385d4209f56aef0c34797128951943cee56654bc19aa95a52ed75925c2d533aa",
   "firmaLocale": true,
-  "proof": "MEUCIQCUy0blqdAm/bBz5ZpoDqzKFlaiYq+is0v4xHJu5wdDewIgW+YlhfPtiAaL811e6Gar6OWK2QeXLCdIllPB+4pzBJk=",
-  "notes": "Firma integrata in SEGNALI. Usa ancora la firma precedente per questa installazione, poi configura la firma nelle impostazioni."
+  "proof": "MEUCIQDuRp2o/1ibLYqptGouNYjchz+Kb+3erOVKX8oA446YewIgXNcxAZIfXRtEapcv5k/1q5m4DwKMHcFaHbjF6j1tJlE=",
+  "notes": "Stato della firma integrata più chiaro. Autorizza la firma sul telefono e conferma con Android."
 }
