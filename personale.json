@@ -1,8 +1,8 @@
 {
-  "versionCode": 187,
-  "versionName": "6.0.92",
-  "apk": "Segnali-187-unsigned.apk",
-  "sha256": "55ca64b3c4f2033f913bd9987d8aed9dce00e3477e3eaa1def293f8c49bfa228",
+  "versionCode": 188,
+  "versionName": "6.0.93",
+  "apk": "Segnali-188-unsigned.apk",
+  "sha256": "cd18888a984f6a9ead7bbbe8561a091cc145c4ba77a2a30d4b914db16d357ccb",
   "firmaLocale": true,
-  "notes": "AGGIORNA scarica il pacchetto in Download/SEGNALI. Verifica l’impronta ricevuta separatamente prima di firmare sul telefono."
+  "notes": "Stato e avvisi Cloud nelle impostazioni. Verifica l’impronta ricevuta separatamente prima di firmare."
 }
