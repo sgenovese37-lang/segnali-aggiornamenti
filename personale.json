@@ -1,9 +1,9 @@
 {
-  "versionCode": 200,
-  "versionName": "6.1.5",
-  "apk": "Segnali-200-unsigned.apk",
-  "sha256": "3976ce709f5866fde9d1cd11378a221af3970e81f3ce1152c3ade80b38dc29ae",
+  "versionCode": 201,
+  "versionName": "6.1.6",
+  "apk": "Segnali-201-unsigned.apk",
+  "sha256": "e4f6bd84271354f1b10e5307df916fd002108becf34de52ea70d066b1d805bfa",
   "firmaLocale": true,
-  "proof": "MEYCIQD/0xsjiNVvphiKhZDgalUrSy+WVpwM/b56hk/bVdP6twIhAObJLMMhJZk/HylqJSkc6beYOS6hqgeF7XV1YMTWXfjc",
-  "notes": "Home e Radar \u00b7 XGBoost 1h e 4h sui nuovi avvisi principali idonei. Stime sperimentali in R e fattori. Il test 1h non ha distinto casi positivi. Confronto privato nel Diario simulato. Nessun ordine o filtro."
+  "proof": "MEUCIQDuMaoDxPMJLAq0fWNiNIXZgA4tnTMqhoN/iPasiTLXWAIgWxNO9XMbD8vwnX3ma8mm1LQn0UkUNQd6ND0MR7GodNY=",
+  "notes": "XGBoost 1h \u00b7 Modello sperimentale in parallelo e confronto in Radar sulle stesse chiusure. Il modello 4h e i segnali restano invariati."
 }
