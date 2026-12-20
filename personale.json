@@ -1,9 +1,9 @@
 {
-  "versionCode": 197,
-  "versionName": "6.1.2",
-  "apk": "Segnali-197-unsigned.apk",
-  "sha256": "c2e42bb37ccb30284618f421b6fea2fcfdc2d7b3dd508a63db4fbc29ae2a3220",
+  "versionCode": 198,
+  "versionName": "6.1.3",
+  "apk": "Segnali-198-unsigned.apk",
+  "sha256": "5b9b6dd4fe8d90309c21eb002575528c5f75b5f7c773ff982f4f4cc07e2c5f2c",
   "firmaLocale": true,
-  "proof": "MEQCID+JOYUp0Ry8d1t7LyInPgo8+TfEGwWAVs/6Oyna8NGNAiA/vGZF+GXO9/zd/468sFgai2hmHjM2PNVWeZrfw6CP4g==",
-  "notes": "Radar \u2192 XGBoost. Confronto delle soglie in simulazione, guadagni limitati al target ed errore medio assoluto. Segnali reali invariati."
+  "proof": "MEUCIQDIKJhT50GhF3NVrr2sACbHAmI1HKnm3yuF1hD4bgBKAAIgUwVeVltoI14pTVydtG0JQ6TX8fdcEUjqqx6GXb2F1z4=",
+  "notes": "Radar \u2192 XGBoost \u2192 Apprendimento settimanale. Confronto LONG e SHORT, condizioni di mercato, indicatori influenti e prossimo controllo. Solo simulazione."
 }
