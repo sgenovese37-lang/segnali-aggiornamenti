@@ -1,9 +1,9 @@
 {
-  "versionCode": 216,
-  "versionName": "7.0.0",
-  "apk": "Segnali-216-unsigned.apk",
-  "sha256": "ae01f29f9e316cf41e5926fe47d153f0271f8e35c4217660ad196d5e478f375f",
+  "versionCode": 217,
+  "versionName": "7.0.1",
+  "apk": "Segnali-217-unsigned.apk",
+  "sha256": "38fc58108698bb676adb7ec2bf4e888b18177d749f2311c77662c16401c5b0d9",
   "firmaLocale": true,
-  "proof": "MEUCIQCDbgKTzgA9SHFbzeFDKrGe+e49/3/8PIstJOP88efX1gIgLqvJQDQgcI2uMKsqyyBPabl3hjGIU7/8Ch8r41/xS7s=",
-  "notes": "Cloud 4.0 \u00b7 Motore Adattivo su 150 contratti fissi. Eliminata la soglia di volume nelle 24 ore. Prima di ogni avviso il telefono verifica spread, profondit\u00e0 e prezzo stimato su Bitunix. In Occasioni trovi il motivo delle attese. XGBoost aggiornato dove validato. Nessun ordine automatico."
+  "proof": "MEUCIQCxTav5USlgzUzL5s2quFSiSfmQYXcTICNfWVrySmA7uAIgaj5dfmId3D+8x0AVsgevDy7qM0F/CXHR2WQ79h2p3Jg=",
+  "notes": "Storico Cloud sincronizzato per la modalità scelta. In Home, apri Cloud per vedere ora e copertura. Dati mancanti, storico insufficiente e filtro non superato hanno ora motivi distinti. Le pause per le notizie restano attive. Nessun ordine automatico."
 }
