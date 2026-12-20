@@ -1,9 +1,9 @@
 {
-  "versionCode": 210,
-  "versionName": "6.5.2",
-  "apk": "Segnali-210-unsigned.apk",
-  "sha256": "3769ebc0a8d5c947073bb41f06a097e5b09619fd5fd01a9a932a66cf9879e5e5",
+  "versionCode": 211,
+  "versionName": "6.5.3",
+  "apk": "Segnali-211-unsigned.apk",
+  "sha256": "16b1b33afea706cb5977dbd026bebadc1feaf9cdbe0343544a84e174d154752f",
   "firmaLocale": true,
-  "proof": "MEUCIQDd9FFn7mc6WfFoWSGZ3YE+toKgp0TfnZkIyd5M3rtQ3AIgOwFdmo7+4DuUz4iq0afcSe9Idf4CxjHA3zLbmAjU5N4=",
-  "notes": "Occasioni sostituisce Mercati. Vedi cosa manca per un avviso, il termine e la stima XGBoost quando disponibile. Top 50 ora dentro Radar. Regole degli avvisi invariate, nessun ordine automatico."
+  "proof": "MEUCIQDZ2GplS9cO/2WzlFWeARsK2hOtNkivVrXHxKv1yfFEGgIgTkt/J15LZ3xDBTX3tLqlQBXg/WzUKIKbFNYMlCg1mGg=",
+  "notes": "Radar \u00b7 Volumi orari aggiornati, precedenti e assenti. Tocca Volumi orari per il dettaglio. Solo i dati aggiornati contano per i nuovi picchi. Segnali e ordini invariati."
 }
