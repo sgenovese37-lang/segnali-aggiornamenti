@@ -1,9 +1,9 @@
 {
-  "versionCode": 204,
-  "versionName": "6.2.2",
-  "apk": "Segnali-204-unsigned.apk",
-  "sha256": "a2afe84733bf495f86d8230dd2886bafb572bcb3604377c159dc2bbe96b1fd70",
+  "versionCode": 205,
+  "versionName": "6.3.0",
+  "apk": "Segnali-205-unsigned.apk",
+  "sha256": "13eba6a70b0f5e1f6be06dd421c3b7ad92653095e31869cf0d20bf9698bceb5b",
   "firmaLocale": true,
-  "proof": "MEYCIQC4OMCc3cugcQ1ishPMLeX96pd/YHZ3AXcd0VWykicvHQIhAM3kTlkrSQs45lpwuhdRU9PFYiteuchzWDtxgDeoaSPw",
-  "notes": "Verifica storica via Cloud anche su rete mobile per i mercati coperti con calendario vuoto. Impostazioni mostra la soglia Top 50, la copertura e quanti superano il filtro storico a 1h e 4h. Nessun ordine automatico."
+  "proof": "MEUCIGejmHHUemPztKCph3G+XiOhBLSHGwKvxBwobZLAGhXXAiEAlcxBz64NVWPulLQEGcjlSOeSPQjVlj5dHmNKnNy7vNI=",
+  "notes": "SEGNALI 3.2 \u00b7 Avvisi reali anche su 15m e 30m con conferma a 1h. Verifica storica aggiornata su quattro intervalli. Controllo predefinito ogni 15 minuti, preferenze esplicite rispettate. Nessun ordine automatico."
 }
