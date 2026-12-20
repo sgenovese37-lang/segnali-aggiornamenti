@@ -1,9 +1,9 @@
 {
-  "versionCode": 194,
-  "versionName": "6.0.99",
-  "apk": "Segnali-194-unsigned.apk",
-  "sha256": "aa5807d71ef12415a8acfcf351113565de4389c8e92e94f36ace00869c456991",
+  "versionCode": 195,
+  "versionName": "6.1.0",
+  "apk": "Segnali-195-unsigned.apk",
+  "sha256": "f2857d341085b33951c8c32f5ccd8164d045cac9d09028010ce9c04cf7d8979f",
   "firmaLocale": true,
-  "proof": "MEQCIC88DBhTva3eHQasLxFC/gZJ51XONuMik1YcTcAT3HDtAiB3lLbR8xaKlMcbJ43jfPqCP02CaDDP8uKtstxE92QvEQ==",
-  "notes": "Home → Cloud. Dettaglio mercati e soglia volume. Verifica diretta della chiusura BTC Binance Futures quando manca sul Cloud. Regole dei segnali invariate."
+  "proof": "MEQCIDUtmsOHbjkwrDcQ4WGXR9HAgaw5zZIE5urRAMSf2R8DAiBviF9YnKRnh6baYobzfWCjLP8j2uxy9oaUmNTxHbyFWA==",
+  "notes": "Radar \u2192 XGBoost. Laboratorio Top 50 in simulazione, copertura e confronto dei risultati. Nessuna modifica ai segnali reali."
 }
