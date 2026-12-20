@@ -1,9 +1,9 @@
 {
-  "versionCode": 207,
-  "versionName": "6.4.0",
-  "apk": "Segnali-207-unsigned.apk",
-  "sha256": "3fec688f4171d150e29190d2aa149e9bd14b6521e44939c8af85a4d15790a457",
+  "versionCode": 208,
+  "versionName": "6.5.0",
+  "apk": "Segnali-208-unsigned.apk",
+  "sha256": "c6992358263ad1671284c3e91fd2f0ced53a69559ac4e34d30be22d55b81dea6",
   "firmaLocale": true,
-  "proof": "MEUCIEM71SAyK3i04Dqpe6DpYY/xWIH2S/gOYTQU0FjzZzXQAiEA5O4eEYoOFx/ffQSnVl7JVI68Ait/xAvGoOUUUXZ+fwc=",
-  "notes": "SEGNALI 3.4 \u00b7 Quattro modelli XGBoost aggiornati. Dopo gli avvisi principali, dati tecnici inviati a Cloudflare Workers AI per un commento in italiano. Nessun dato del conto e nessun ordine automatico. Quota condivisa 12/giorno, 300/mese."
+  "proof": "MEYCIQCbQXA7gzhZczShPOUuUEscP36PvcYDqrhnv/l6n5tdtQIhANV0//RWar9aPEBjpfR18FBJGEYvCTg6/57JefAmGe5T",
+  "notes": "SEGNALI 3.5 \u00b7 Registro tecnico Cloud in Radar, modalit\u00e0 Adattiva opzionale, risultati per mercato e intervallo, aggiornamento dei modelli validati. Avvisi personali sul telefono. Nessun ordine automatico."
 }
