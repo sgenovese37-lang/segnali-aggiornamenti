@@ -1,9 +1,9 @@
 {
-  "versionCode": 209,
-  "versionName": "6.5.1",
-  "apk": "Segnali-209-unsigned.apk",
-  "sha256": "101640b27d292997a275377b1c98631217cdcfe2c7c9ec034d90e0b806439afe",
+  "versionCode": 210,
+  "versionName": "6.5.2",
+  "apk": "Segnali-210-unsigned.apk",
+  "sha256": "3769ebc0a8d5c947073bb41f06a097e5b09619fd5fd01a9a932a66cf9879e5e5",
   "firmaLocale": true,
-  "proof": "MEUCIQDn//sho35IeCT/LBrmnZWwTUTzzx8dyjfg5gt91iD1JAIgSioyBMwj5djAXIM2PuCQ5CeuXcqd8pr+iEKTC7d15yI=",
-  "notes": "Top 50 fissa e Pump.fun su Bitunix. Impostazioni riordinate, storico e volumi dal Cloud. La liquidit\u00e0 limita gli avvisi, non la scansione. Nessun ordine automatico."
+  "proof": "MEUCIQDd9FFn7mc6WfFoWSGZ3YE+toKgp0TfnZkIyd5M3rtQ3AIgOwFdmo7+4DuUz4iq0afcSe9Idf4CxjHA3zLbmAjU5N4=",
+  "notes": "Occasioni sostituisce Mercati. Vedi cosa manca per un avviso, il termine e la stima XGBoost quando disponibile. Top 50 ora dentro Radar. Regole degli avvisi invariate, nessun ordine automatico."
 }
