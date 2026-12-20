@@ -1,9 +1,9 @@
 {
-  "versionCode": 206,
-  "versionName": "6.3.1",
-  "apk": "Segnali-206-unsigned.apk",
-  "sha256": "aaadb62be825aa3ba8ab05cdb86e0b25b5bf195c703b6f1dcffe8be9df788578",
+  "versionCode": 207,
+  "versionName": "6.4.0",
+  "apk": "Segnali-207-unsigned.apk",
+  "sha256": "3fec688f4171d150e29190d2aa149e9bd14b6521e44939c8af85a4d15790a457",
   "firmaLocale": true,
-  "proof": "MEUCIQD5fp+kb9wbwTIp+cLrXf0duyG4OD6gadxx1henNXdj9gIgdU3kNdn2kvA1ICUGHIrZ2yKgiIVShdL3CbPTXQRwPGo=",
-  "notes": "SEGNALI 3.3 \u00b7 XGBoost anche su 15m e 30m per i mercati coperti. Stima indicativa sulla scheda. Radar confronta le chiusure registrate nel Portafoglio per modalit\u00e0. Nessun blocco degli avvisi o ordine automatico."
+  "proof": "MEUCIEM71SAyK3i04Dqpe6DpYY/xWIH2S/gOYTQU0FjzZzXQAiEA5O4eEYoOFx/ffQSnVl7JVI68Ait/xAvGoOUUUXZ+fwc=",
+  "notes": "SEGNALI 3.4 \u00b7 Quattro modelli XGBoost aggiornati. Dopo gli avvisi principali, dati tecnici inviati a Cloudflare Workers AI per un commento in italiano. Nessun dato del conto e nessun ordine automatico. Quota condivisa 12/giorno, 300/mese."
 }
