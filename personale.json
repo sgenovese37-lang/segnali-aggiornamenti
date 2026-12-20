@@ -1,9 +1,9 @@
 {
-  "versionCode": 203,
-  "versionName": "6.2.1",
-  "apk": "Segnali-203-unsigned.apk",
-  "sha256": "815edc25f3f485bd8ca07c7cfc571322a141c290814f446cb95260d949612d72",
+  "versionCode": 204,
+  "versionName": "6.2.2",
+  "apk": "Segnali-204-unsigned.apk",
+  "sha256": "a2afe84733bf495f86d8230dd2886bafb572bcb3604377c159dc2bbe96b1fd70",
   "firmaLocale": true,
-  "proof": "MEQCIHm+4HPEg/SgONVH4Fkch/AzPu5Yjccm9kgI/uvFfLtxAiAUddZBrMOTnW7XgiyxZl/hYSFW5sR37uZcnhIsBaHAUw==",
-  "notes": "Avvisi reali 1h e 4h. Con Tutte le crypto, la Top 50 entra da 3 mln USDT su Bitunix con volumi recenti, salvo soglie inferiori. Avviso di liquidit\u00e0 ridotta sotto 5 mln. Catalogo orario e correzione degli invii falliti. Nessun ordine automatico."
+  "proof": "MEYCIQC4OMCc3cugcQ1ishPMLeX96pd/YHZ3AXcd0VWykicvHQIhAM3kTlkrSQs45lpwuhdRU9PFYiteuchzWDtxgDeoaSPw",
+  "notes": "Verifica storica via Cloud anche su rete mobile per i mercati coperti con calendario vuoto. Impostazioni mostra la soglia Top 50, la copertura e quanti superano il filtro storico a 1h e 4h. Nessun ordine automatico."
 }
