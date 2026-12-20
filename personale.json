@@ -1,9 +1,9 @@
 {
-  "versionCode": 196,
-  "versionName": "6.1.1",
-  "apk": "Segnali-196-unsigned.apk",
-  "sha256": "ab0b1895df508350ab4384d82ff3437440fb2e4f02894ef7dd554e5aa169f26b",
+  "versionCode": 197,
+  "versionName": "6.1.2",
+  "apk": "Segnali-197-unsigned.apk",
+  "sha256": "c2e42bb37ccb30284618f421b6fea2fcfdc2d7b3dd508a63db4fbc29ae2a3220",
   "firmaLocale": true,
-  "proof": "MEQCIHKZ5NT+Jx5SYRNdCmD+erXTsc3NCndPHl4nAgCHjqD4AiA8rQJ/AwMwWpRFeOfOaEwt0pJEZfwLjhQCq1BKKJVfNg==",
-  "notes": "Radar \u2192 XGBoost. Perdite evitate e guadagni persi in simulazione, confronto LONG e SHORT, mercati mancanti e fonte dei volumi. Segnali reali invariati."
+  "proof": "MEQCID+JOYUp0Ry8d1t7LyInPgo8+TfEGwWAVs/6Oyna8NGNAiA/vGZF+GXO9/zd/468sFgai2hmHjM2PNVWeZrfw6CP4g==",
+  "notes": "Radar \u2192 XGBoost. Confronto delle soglie in simulazione, guadagni limitati al target ed errore medio assoluto. Segnali reali invariati."
 }
