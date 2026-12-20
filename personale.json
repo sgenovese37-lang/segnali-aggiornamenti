@@ -1,9 +1,9 @@
 {
-  "versionCode": 214,
-  "versionName": "6.8.0",
-  "apk": "Segnali-214-unsigned.apk",
-  "sha256": "637f05cf14fd78a7776c8e49fe15355dc5ff72b849f0151d6b0ec8b1db8ed3c9",
+  "versionCode": 215,
+  "versionName": "6.9.0",
+  "apk": "Segnali-215-unsigned.apk",
+  "sha256": "db70632a30b67d981c7167fd59a680df92798409fcd1dad23d9a9c69354957b4",
   "firmaLocale": true,
-  "proof": "MEUCIQC6yj3FlqhHfvt0AVFR1NWOpbYrM3OoxYDCsrXzyie26QIgG15pn0Sye2Tu93hX9x5ycTXCZ+aagK8XFFXURs9lQBo=",
-  "notes": "Cloud 3.8 \u00b7 Confronto BTC con fonti automatiche e riserve Gate, OKX e Bitget. Radar distingue i confronti recuperati. In Analisi \u2192 Affidabilit\u00e0 degli avvisi \u2192 Fonti trovi la verifica XGBoost per O e BTW a 4 ore. Nessun ordine automatico."
+  "proof": "MEQCIEcoyOnhCFmrP0jRpU1azaVo/a2MngHP095oO4afUXuSAiBO3gA4BFIvw+/4a38Sn+FvXeJ19BNgPYD/hs73XlE6fw==",
+  "notes": "Cloud 3.9 \u00b7 Adattiva attiva al primo avvio. Precisione sui quattro intervalli e, solo per gli SHORT a 4 ore con trend e storico favorevoli, valutazione da 65 punti. In Occasioni vedi se Android blocca gli avvisi. Nuova sintesi, controllo del prezzo e verifica separata di LONG e SHORT. Nessun ordine automatico."
 }
