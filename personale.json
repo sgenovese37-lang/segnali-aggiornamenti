@@ -1,9 +1,9 @@
 {
-  "versionCode": 215,
-  "versionName": "6.9.0",
-  "apk": "Segnali-215-unsigned.apk",
-  "sha256": "db70632a30b67d981c7167fd59a680df92798409fcd1dad23d9a9c69354957b4",
+  "versionCode": 216,
+  "versionName": "7.0.0",
+  "apk": "Segnali-216-unsigned.apk",
+  "sha256": "ae01f29f9e316cf41e5926fe47d153f0271f8e35c4217660ad196d5e478f375f",
   "firmaLocale": true,
-  "proof": "MEQCIEcoyOnhCFmrP0jRpU1azaVo/a2MngHP095oO4afUXuSAiBO3gA4BFIvw+/4a38Sn+FvXeJ19BNgPYD/hs73XlE6fw==",
-  "notes": "Cloud 3.9 \u00b7 Adattiva attiva al primo avvio. Precisione sui quattro intervalli e, solo per gli SHORT a 4 ore con trend e storico favorevoli, valutazione da 65 punti. In Occasioni vedi se Android blocca gli avvisi. Nuova sintesi, controllo del prezzo e verifica separata di LONG e SHORT. Nessun ordine automatico."
+  "proof": "MEUCIQCDbgKTzgA9SHFbzeFDKrGe+e49/3/8PIstJOP88efX1gIgLqvJQDQgcI2uMKsqyyBPabl3hjGIU7/8Ch8r41/xS7s=",
+  "notes": "Cloud 4.0 \u00b7 Motore Adattivo su 150 contratti fissi. Eliminata la soglia di volume nelle 24 ore. Prima di ogni avviso il telefono verifica spread, profondit\u00e0 e prezzo stimato su Bitunix. In Occasioni trovi il motivo delle attese. XGBoost aggiornato dove validato. Nessun ordine automatico."
 }
