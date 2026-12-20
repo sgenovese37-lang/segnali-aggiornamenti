@@ -1,9 +1,9 @@
 {
-  "versionCode": 199,
-  "versionName": "6.1.4",
-  "apk": "Segnali-199-unsigned.apk",
-  "sha256": "c7301aad210db4d8a86e0ac1faa03a0421c1b443b043dae65cbc1eb02814a55d",
+  "versionCode": 200,
+  "versionName": "6.1.5",
+  "apk": "Segnali-200-unsigned.apk",
+  "sha256": "3976ce709f5866fde9d1cd11378a221af3970e81f3ce1152c3ade80b38dc29ae",
   "firmaLocale": true,
-  "proof": "MEUCIDPVuv4dokNTmlZIzBND7h/RRmnoo5uEl1H8s//3n5PiAiEAoOvO9HqABzkjkk6FcSoJFlg7zlO8wCqN1WjqVR2MILI=",
-  "notes": "Home \u2192 Segnali aperti. Contesto sperimentale XGBoost a 15 minuti per la stessa crypto e direzione. Stima separata dai livelli del segnale. Nessun ordine automatico."
+  "proof": "MEYCIQD/0xsjiNVvphiKhZDgalUrSy+WVpwM/b56hk/bVdP6twIhAObJLMMhJZk/HylqJSkc6beYOS6hqgeF7XV1YMTWXfjc",
+  "notes": "Home e Radar \u00b7 XGBoost 1h e 4h sui nuovi avvisi principali idonei. Stime sperimentali in R e fattori. Il test 1h non ha distinto casi positivi. Confronto privato nel Diario simulato. Nessun ordine o filtro."
 }
