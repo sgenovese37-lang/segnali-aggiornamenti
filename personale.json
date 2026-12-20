@@ -1,9 +1,9 @@
 {
-  "versionCode": 211,
-  "versionName": "6.5.3",
-  "apk": "Segnali-211-unsigned.apk",
-  "sha256": "16b1b33afea706cb5977dbd026bebadc1feaf9cdbe0343544a84e174d154752f",
+  "versionCode": 212,
+  "versionName": "6.6.0",
+  "apk": "Segnali-212-unsigned.apk",
+  "sha256": "a7dce56afc348bc7a65e3443d16682ac84e657d56983ebc3d940a1542144def7",
   "firmaLocale": true,
-  "proof": "MEUCIQDZ2GplS9cO/2WzlFWeARsK2hOtNkivVrXHxKv1yfFEGgIgTkt/J15LZ3xDBTX3tLqlQBXg/WzUKIKbFNYMlCg1mGg=",
-  "notes": "Radar \u00b7 Volumi orari aggiornati, precedenti e assenti. Tocca Volumi orari per il dettaglio. Solo i dati aggiornati contano per i nuovi picchi. Segnali e ordini invariati."
+  "proof": "MEQCIDk1rg6KNf+OMtI5Y2HYvWU24SR3SnlSePusYKuHXkUhAiBMNjAU+4MsJnvL/CzKtaGlrovxXPJZpR1p4xmD+1Qy1Q==",
+  "notes": "Cloud 3.6 \u00b7 Radar, indicatori, storico e XGBoost sulla stessa occasione. Llama evidenzia un dato dopo l\u2019avviso. In Impostazioni trovi XGBoost e Llama. Nessun ordine automatico."
 }
