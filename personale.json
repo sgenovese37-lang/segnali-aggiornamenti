@@ -1,9 +1,9 @@
 {
-  "versionCode": 213,
-  "versionName": "6.7.0",
-  "apk": "Segnali-213-unsigned.apk",
-  "sha256": "6607579a20e9ade5914435759bd95444ad191d7b20aa6b7a4e4684d83126dfd4",
+  "versionCode": 214,
+  "versionName": "6.8.0",
+  "apk": "Segnali-214-unsigned.apk",
+  "sha256": "637f05cf14fd78a7776c8e49fe15355dc5ff72b849f0151d6b0ec8b1db8ed3c9",
   "firmaLocale": true,
-  "proof": "MEYCIQDHTM4yNjIqWLhoETiquXZEcD/RMjYRvtQzQYrD9eKSOQIhAOOCEox/vZsLMtPZ3IQMvEpujYdjqNwa6W6XIsIpjt6z",
-  "notes": "Cloud 3.7 \u00b7 In Analisi \u2192 Affidabilit\u00e0 degli avvisi trovi il confronto con XGBoost, il filtro storico e la copertura delle fonti. Home e Occasioni mostrano conferme e dubbi. Nessun ordine automatico."
+  "proof": "MEUCIQC6yj3FlqhHfvt0AVFR1NWOpbYrM3OoxYDCsrXzyie26QIgG15pn0Sye2Tu93hX9x5ycTXCZ+aagK8XFFXURs9lQBo=",
+  "notes": "Cloud 3.8 \u00b7 Confronto BTC con fonti automatiche e riserve Gate, OKX e Bitget. Radar distingue i confronti recuperati. In Analisi \u2192 Affidabilit\u00e0 degli avvisi \u2192 Fonti trovi la verifica XGBoost per O e BTW a 4 ore. Nessun ordine automatico."
 }
