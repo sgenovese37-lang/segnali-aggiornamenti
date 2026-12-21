@@ -1,9 +1,9 @@
 {
-  "versionCode": 226,
-  "versionName": "7.6.0",
-  "apk": "Segnali-226-unsigned.apk",
-  "sha256": "c83355d5eb47e1570d2288a0a21e00d26510398711b29bfb8ac017b4f95b9952",
+  "versionCode": 227,
+  "versionName": "7.7.0",
+  "apk": "Segnali-227-unsigned.apk",
+  "sha256": "e53c09bc983a3b33430bfbc601e9c9c2582b2c1d3d7e7aa08b041067060d737d",
   "firmaLocale": true,
-  "proof": "MEQCIHWV5F7SARmcaU2hDF+7FyzWJx8hFKndnDakwm0A5kjIAiB1iU48kG4aZwZoQBh7/VSQVusdBL14MIq+LsDUu+Nu9w==",
-  "notes": "13 nuovi temi con anteprime in Impostazioni → Aspetto e privacy → Temi. Scegli tra 8 squadre e 5 stili Dark. I 6 temi precedenti restano disponibili e il tema attivo viene mantenuto. Nei nuovi temi, Su Bitunix mostra prima le posizioni. Con «Torna a…» ripristini il tema precedente. Modalità e segnali invariati."
+  "proof": "MEUCIEQAg5Fuba9LFtbR56+Bo0T20zHyd4OstjBwsnkmwHH5AiEAl6Tw3Qcsmwjnk4ns9cfIYohybCFcKZaNUqC4w3hXEtY=",
+  "notes": "Registro Cloud privato facoltativo in Analisi → Affidabilità degli avvisi → Fonti → Riaddestramento XGBoost. Collega il registro con il codice personale. Confronta la stima originale, il Diario e le chiusure Bitunix abbinabili. Modalità, avvisi e protezioni invariati."
 }
