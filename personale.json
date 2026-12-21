@@ -1,9 +1,9 @@
 {
-  "versionCode": 227,
-  "versionName": "7.7.0",
-  "apk": "Segnali-227-unsigned.apk",
-  "sha256": "e53c09bc983a3b33430bfbc601e9c9c2582b2c1d3d7e7aa08b041067060d737d",
+  "versionCode": 228,
+  "versionName": "7.7.1",
+  "apk": "Segnali-228-unsigned.apk",
+  "sha256": "9386e9894084cb0c838482f1d8b0845e6994fc0bfba8a66dbb482b9e7e7753fc",
   "firmaLocale": true,
-  "proof": "MEUCIEQAg5Fuba9LFtbR56+Bo0T20zHyd4OstjBwsnkmwHH5AiEAl6Tw3Qcsmwjnk4ns9cfIYohybCFcKZaNUqC4w3hXEtY=",
-  "notes": "Registro Cloud privato facoltativo in Analisi → Affidabilità degli avvisi → Fonti → Riaddestramento XGBoost. Collega il registro con il codice personale. Confronta la stima originale, il Diario e le chiusure Bitunix abbinabili. Modalità, avvisi e protezioni invariati."
+  "proof": "MEQCIGT12tBmO0/T59K2bL6CkP25TUa4lrlTD5O8BZnL7bOnAiA+XLxxWv9odCSNSWBS+778E69K5hHh8oh+xg+ezmdE5Q==",
+  "notes": "In Analisi → Affidabilità degli avvisi → Fonti, XGBoost personale mostra le chiusure valide, i giorni e i mercati necessari per l’avvio automatico nel Cloud privato. La verifica resta separata dai segnali. Modalità e protezioni invariate."
 }
