@@ -1,9 +1,9 @@
 {
-  "versionCode": 230,
-  "versionName": "7.9.0",
-  "apk": "Segnali-230-unsigned.apk",
-  "sha256": "3de2e3f153ec61414da0e3f956d7ebdfde9b551d52bd3d2f9dda3513ea69f332",
+  "versionCode": 231,
+  "versionName": "7.10.0",
+  "apk": "Segnali-231-unsigned.apk",
+  "sha256": "267754f9df9d5c157225f751df72b16c29cfdf3ab665ac41f627bfbd538f5041",
   "firmaLocale": true,
-  "proof": "MEUCIQCm8AnCtZYvEehZcmhgE03M8Blg1Ax9xyNAjz65lilGaQIgUpKX5poFzJZG3W9fHNqjEWw8vad+76rAb8qQL+7/sQI=",
-  "notes": "Tutti i 19 temi hanno una lancetta dedicata e nuovi dettagli grafici. San Siro e il tridente per il Milan, Piazza Duomo e il biscione per l’Inter. Scegli il tema in Impostazioni → Temi. Segnali e protezioni invariati."
+  "proof": "MEUCIBNqf8UxpSxnB3TpDy912SRyrHR+BbemI+fA1NZ254cjAiEAifhjIHzgoHuEgstohn44b8BYkFbdC8QWML3E+2xoK3g=",
+  "notes": "Sei nuovi temi in Impostazioni → Aspetto e privacy → Temi → Speciali. Scegli Harry Potter, NBA, Horror, Ronin, Atlantide o Anubi. Ogni tema ha una lancetta dedicata e colori coordinati nelle schermate. I 19 temi precedenti restano disponibili. Segnali e protezioni invariati."
 }
