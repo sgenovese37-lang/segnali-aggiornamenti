@@ -1,9 +1,9 @@
 {
-  "versionCode": 221,
-  "versionName": "7.3.0",
-  "apk": "Segnali-221-unsigned.apk",
-  "sha256": "1bed9592a25f2b1878eb015f216789f84e947cdef04807002b5179bf7f188a3c",
+  "versionCode": 222,
+  "versionName": "7.3.1",
+  "apk": "Segnali-222-unsigned.apk",
+  "sha256": "883bd836bfde2ec42243b1b108e68447d0422b5abf38cef5613bd4b89373b202",
   "firmaLocale": true,
-  "proof": "MEUCIQDDKqbdsbgZga/alNagLvsizfrulVb/EpyvFJvVMs1H9wIgVDQCex4IMlZq/fLgG3yENRdsLqnjb42GadsnJ0llzbY=",
-  "notes": "Analisi → Affidabilità degli avvisi. Confronta gli intervalli e verifica gli esiti del Diario dopo i costi stimati. In Fonti trovi il riaddestramento XGBoost. Home → Archivio mostra il PnL delle chiusure Bitunix caricate. Recupero dei controlli in ritardo quando Android lo consente. Modalità invariata e nessun ordine automatico."
+  "proof": "MEUCIDbSIF7iwDlZn9EMX0sOzVKpXjJhiZUMsrB29eA/fqypAiEAmMx/9KfSxOiaD9/YpEUpbvuouUvqGcjHt/jCT9ycgjQ=",
+  "notes": "Crea immagine · Trascina lo sfondo e ingrandisci con due dita o con il cursore. Ripristina riporta allo scatto iniziale. Puoi cambiare tra Toro, Orso e Galleria mantenendo il ritaglio durante la modifica. La foto originale resta intatta."
 }
