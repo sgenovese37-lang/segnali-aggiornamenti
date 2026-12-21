@@ -1,9 +1,9 @@
 {
-  "versionCode": 218,
-  "versionName": "7.1.0",
-  "apk": "Segnali-218-unsigned.apk",
-  "sha256": "c43c19cdaa0a7e40101c8744ce9b593564d63b7f0fcbcd0ba133a95ca828f320",
+  "versionCode": 219,
+  "versionName": "7.2.0",
+  "apk": "Segnali-219-unsigned.apk",
+  "sha256": "8bffa27c9d42ebab2a55b07b95f6ff1eb95d0eebadc183a953c3f7d574dae4ab",
   "firmaLocale": true,
-  "proof": "MEYCIQDmsiDxkKyZ9dx0HxCZxZ2+3ZwL+q9shtx0CEEj/JkqAwIhALepTytcvauqAoXvAI9POl6ejQpKpHUzDF0rBgpz0cx5",
-  "notes": "XGBoost distingue stime neutre e da confermare sui nuovi avvisi. Corrette la volatilità nella scheda e la lettura del trend a 15 e 30 minuti. In Home, apri Cloud per vedere le pause notturne. Modalità e limiti restano invariati. Nessun ordine automatico."
+  "proof": "MEUCICTg54bqdwojNjj4X4iasCCba54H5oa1XgRpMxQFLLMAAiEA+766miLhOgiHNdv/X6cGuiNPm4Gis3LhTxvG4BRpYD0=",
+  "notes": "Apri Portafoglio → Storico operazioni, scegli una posizione Bitunix chiusa e tocca Crea immagine. Scegli Toro, Orso o una foto dalla galleria. Controlla l’anteprima e salva o condividi il PNG. Il ROI lordo stimato usa prezzi medi e leva, prima dei costi. Saldo e importi in USDT restano privati."
 }
