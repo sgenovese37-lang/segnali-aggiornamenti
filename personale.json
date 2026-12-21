@@ -1,9 +1,9 @@
 {
-  "versionCode": 225,
-  "versionName": "7.5.0",
-  "apk": "Segnali-225-unsigned.apk",
-  "sha256": "7084397a9590dd711d074693ceac13dfe3a47911eec8c864cbb4b48cae6bd341",
+  "versionCode": 226,
+  "versionName": "7.6.0",
+  "apk": "Segnali-226-unsigned.apk",
+  "sha256": "c83355d5eb47e1570d2288a0a21e00d26510398711b29bfb8ac017b4f95b9952",
   "firmaLocale": true,
-  "proof": "MEQCIADPJ0HRyLCmEu5WWfF7OxvgoqLLOOUaBXw5fk96gdQkAiAyTzJvs+rtCI9WA+aCZt4WYYQ9CK1YhL5e4khf4d8tUQ==",
-  "notes": "Due temi facoltativi, PISTA LIGHT e PISTA DARK. Provali in Impostazioni → Aspetto e privacy → Tema. Il tema attuale resta attivo dopo l’aggiornamento. Con «Torna a…» ripristini quello precedente. Il tachimetro mostra il Mark Price delle posizioni Bitunix verificate o l’ultimo prezzo del segnale. Modalità e avvisi invariati."
+  "proof": "MEQCIHWV5F7SARmcaU2hDF+7FyzWJx8hFKndnDakwm0A5kjIAiB1iU48kG4aZwZoQBh7/VSQVusdBL14MIq+LsDUu+Nu9w==",
+  "notes": "13 nuovi temi con anteprime in Impostazioni → Aspetto e privacy → Temi. Scegli tra 8 squadre e 5 stili Dark. I 6 temi precedenti restano disponibili e il tema attivo viene mantenuto. Nei nuovi temi, Su Bitunix mostra prima le posizioni. Con «Torna a…» ripristini il tema precedente. Modalità e segnali invariati."
 }
