@@ -1,9 +1,9 @@
 {
-  "versionCode": 223,
-  "versionName": "7.3.2",
-  "apk": "Segnali-223-unsigned.apk",
-  "sha256": "aa46c25676ad09f053560215aeb2668cedf55d420d64d95e6bcf6177b55ce6f3",
+  "versionCode": 224,
+  "versionName": "7.4.0",
+  "apk": "Segnali-224-unsigned.apk",
+  "sha256": "ab08096f0d0e028f234a52a742a789515873e6d77d0dc5d2332b08d6b2a205a6",
   "firmaLocale": true,
-  "proof": "MEUCIDJY9NQhvb5jRwHBkMA8LLm8zTukmn8uQXPZQUiNnwEAAiEA+dFIlI3KIs0UhpVGZFRpI2WENnWFreQCibZ5RipHhBQ=",
-  "notes": "Crea immagine · Ora puoi ridurre lo sfondo sotto il 100% con due dita o con il cursore. Usa Adatta per mostrare tutta la foto accanto ai dati, Ripristina per tornare al 100%. Funziona con Galleria, Toro e Orso."
+  "proof": "MEQCIFzx9oOzZOE+CFmS0xrWGvDorG9vzRwUVZL9kDLZD4aMAiAts7vHwrrxgrm1SkS2BjBDufYcFXy7/cs3PwnAC/4WDA==",
+  "notes": "XGBoost su 15m, 30m, 1h e 4h · Confronto separato LONG e SHORT, costi e risultati per fascia di punti. Segno non indicativo quando il modello non distingue i casi. Dettagli in Analisi → Affidabilità degli avvisi → Storico. Modalità invariata e nessun ordine automatico."
 }
