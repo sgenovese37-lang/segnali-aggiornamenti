@@ -1,9 +1,9 @@
 {
-  "versionCode": 224,
-  "versionName": "7.4.0",
-  "apk": "Segnali-224-unsigned.apk",
-  "sha256": "ab08096f0d0e028f234a52a742a789515873e6d77d0dc5d2332b08d6b2a205a6",
+  "versionCode": 225,
+  "versionName": "7.5.0",
+  "apk": "Segnali-225-unsigned.apk",
+  "sha256": "7084397a9590dd711d074693ceac13dfe3a47911eec8c864cbb4b48cae6bd341",
   "firmaLocale": true,
-  "proof": "MEQCIFzx9oOzZOE+CFmS0xrWGvDorG9vzRwUVZL9kDLZD4aMAiAts7vHwrrxgrm1SkS2BjBDufYcFXy7/cs3PwnAC/4WDA==",
-  "notes": "XGBoost su 15m, 30m, 1h e 4h · Confronto separato LONG e SHORT, costi e risultati per fascia di punti. Segno non indicativo quando il modello non distingue i casi. Dettagli in Analisi → Affidabilità degli avvisi → Storico. Modalità invariata e nessun ordine automatico."
+  "proof": "MEQCIADPJ0HRyLCmEu5WWfF7OxvgoqLLOOUaBXw5fk96gdQkAiAyTzJvs+rtCI9WA+aCZt4WYYQ9CK1YhL5e4khf4d8tUQ==",
+  "notes": "Due temi facoltativi, PISTA LIGHT e PISTA DARK. Provali in Impostazioni → Aspetto e privacy → Tema. Il tema attuale resta attivo dopo l’aggiornamento. Con «Torna a…» ripristini quello precedente. Il tachimetro mostra il Mark Price delle posizioni Bitunix verificate o l’ultimo prezzo del segnale. Modalità e avvisi invariati."
 }
