@@ -1,9 +1,9 @@
 {
-  "versionCode": 228,
-  "versionName": "7.7.1",
-  "apk": "Segnali-228-unsigned.apk",
-  "sha256": "9386e9894084cb0c838482f1d8b0845e6994fc0bfba8a66dbb482b9e7e7753fc",
+  "versionCode": 229,
+  "versionName": "7.8.0",
+  "apk": "Segnali-229-unsigned.apk",
+  "sha256": "692e70cf10e201470846597961b7e222f1bbc6031ca77b069970fd24c5ca1a6d",
   "firmaLocale": true,
-  "proof": "MEQCIGT12tBmO0/T59K2bL6CkP25TUa4lrlTD5O8BZnL7bOnAiA+XLxxWv9odCSNSWBS+778E69K5hHh8oh+xg+ezmdE5Q==",
-  "notes": "In Analisi → Affidabilità degli avvisi → Fonti, XGBoost personale mostra le chiusure valide, i giorni e i mercati necessari per l’avvio automatico nel Cloud privato. La verifica resta separata dai segnali. Modalità e protezioni invariate."
+  "proof": "MEUCIQDuY1kiwXCM5Jxef6iWCFOo69YqjmSJ+jhBA0EfM7qtRwIgYV0ipahUFAf+FPD+2FiNvv4t9czg93yiSLK55o49PyA=",
+  "notes": "Saldo totale stimato e risultato di oggi in primo piano su tutti i 19 temi. Tocca il saldo per aprire Portafoglio con i dettagli Bitunix, oppure il risultato per vedere i periodi. In Home tocca la barra Cloud per il riepilogo della notte e la scheda della posizione per i livelli e il grafico. Segnali e protezioni invariati."
 }
