@@ -1,9 +1,9 @@
 {
-  "versionCode": 219,
-  "versionName": "7.2.0",
-  "apk": "Segnali-219-unsigned.apk",
-  "sha256": "8bffa27c9d42ebab2a55b07b95f6ff1eb95d0eebadc183a953c3f7d574dae4ab",
+  "versionCode": 220,
+  "versionName": "7.2.1",
+  "apk": "Segnali-220-unsigned.apk",
+  "sha256": "cbb286e2b8c4bebfdc0c2001ae5426a9de5bbb7f31c5d44b793c2bcdc5e45870",
   "firmaLocale": true,
-  "proof": "MEUCICTg54bqdwojNjj4X4iasCCba54H5oa1XgRpMxQFLLMAAiEA+766miLhOgiHNdv/X6cGuiNPm4Gis3LhTxvG4BRpYD0=",
-  "notes": "Apri Portafoglio → Storico operazioni, scegli una posizione Bitunix chiusa e tocca Crea immagine. Scegli Toro, Orso o una foto dalla galleria. Controlla l’anteprima e salva o condividi il PNG. Il ROI lordo stimato usa prezzi medi e leva, prima dei costi. Saldo e importi in USDT restano privati."
+  "proof": "MEYCIQD2+bw9eHgEMaSdR38nxsiL73xZpnGloaiDPtS640CdAwIhAJq+yEcWbvct8STtYog5nTZwbHX5gWVbh33F2sMFXDhf",
+  "notes": "Nella Home apri Archivio. In Chiusure Bitunix tocca Crea immagine sulla posizione che vuoi condividere. Scegli Toro, Orso o una foto dalla galleria. Controlla l’anteprima e salva o condividi il PNG. Il ROI lordo stimato usa prezzi medi e leva, prima dei costi. Saldo e importi in USDT restano privati."
 }
