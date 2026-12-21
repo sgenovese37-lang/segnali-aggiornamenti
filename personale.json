@@ -1,9 +1,9 @@
 {
-  "versionCode": 220,
-  "versionName": "7.2.1",
-  "apk": "Segnali-220-unsigned.apk",
-  "sha256": "cbb286e2b8c4bebfdc0c2001ae5426a9de5bbb7f31c5d44b793c2bcdc5e45870",
+  "versionCode": 221,
+  "versionName": "7.3.0",
+  "apk": "Segnali-221-unsigned.apk",
+  "sha256": "1bed9592a25f2b1878eb015f216789f84e947cdef04807002b5179bf7f188a3c",
   "firmaLocale": true,
-  "proof": "MEYCIQD2+bw9eHgEMaSdR38nxsiL73xZpnGloaiDPtS640CdAwIhAJq+yEcWbvct8STtYog5nTZwbHX5gWVbh33F2sMFXDhf",
-  "notes": "Nella Home apri Archivio. In Chiusure Bitunix tocca Crea immagine sulla posizione che vuoi condividere. Scegli Toro, Orso o una foto dalla galleria. Controlla l’anteprima e salva o condividi il PNG. Il ROI lordo stimato usa prezzi medi e leva, prima dei costi. Saldo e importi in USDT restano privati."
+  "proof": "MEUCIQDDKqbdsbgZga/alNagLvsizfrulVb/EpyvFJvVMs1H9wIgVDQCex4IMlZq/fLgG3yENRdsLqnjb42GadsnJ0llzbY=",
+  "notes": "Analisi → Affidabilità degli avvisi. Confronta gli intervalli e verifica gli esiti del Diario dopo i costi stimati. In Fonti trovi il riaddestramento XGBoost. Home → Archivio mostra il PnL delle chiusure Bitunix caricate. Recupero dei controlli in ritardo quando Android lo consente. Modalità invariata e nessun ordine automatico."
 }
