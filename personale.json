@@ -1,9 +1,9 @@
 {
-  "versionCode": 222,
-  "versionName": "7.3.1",
-  "apk": "Segnali-222-unsigned.apk",
-  "sha256": "883bd836bfde2ec42243b1b108e68447d0422b5abf38cef5613bd4b89373b202",
+  "versionCode": 223,
+  "versionName": "7.3.2",
+  "apk": "Segnali-223-unsigned.apk",
+  "sha256": "aa46c25676ad09f053560215aeb2668cedf55d420d64d95e6bcf6177b55ce6f3",
   "firmaLocale": true,
-  "proof": "MEUCIDbSIF7iwDlZn9EMX0sOzVKpXjJhiZUMsrB29eA/fqypAiEAmMx/9KfSxOiaD9/YpEUpbvuouUvqGcjHt/jCT9ycgjQ=",
-  "notes": "Crea immagine · Trascina lo sfondo e ingrandisci con due dita o con il cursore. Ripristina riporta allo scatto iniziale. Puoi cambiare tra Toro, Orso e Galleria mantenendo il ritaglio durante la modifica. La foto originale resta intatta."
+  "proof": "MEUCIDJY9NQhvb5jRwHBkMA8LLm8zTukmn8uQXPZQUiNnwEAAiEA+dFIlI3KIs0UhpVGZFRpI2WENnWFreQCibZ5RipHhBQ=",
+  "notes": "Crea immagine · Ora puoi ridurre lo sfondo sotto il 100% con due dita o con il cursore. Usa Adatta per mostrare tutta la foto accanto ai dati, Ripristina per tornare al 100%. Funziona con Galleria, Toro e Orso."
 }
