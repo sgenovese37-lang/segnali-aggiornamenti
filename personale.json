@@ -1,9 +1,9 @@
 {
-  "versionCode": 229,
-  "versionName": "7.8.0",
-  "apk": "Segnali-229-unsigned.apk",
-  "sha256": "692e70cf10e201470846597961b7e222f1bbc6031ca77b069970fd24c5ca1a6d",
+  "versionCode": 230,
+  "versionName": "7.9.0",
+  "apk": "Segnali-230-unsigned.apk",
+  "sha256": "3de2e3f153ec61414da0e3f956d7ebdfde9b551d52bd3d2f9dda3513ea69f332",
   "firmaLocale": true,
-  "proof": "MEUCIQDuY1kiwXCM5Jxef6iWCFOo69YqjmSJ+jhBA0EfM7qtRwIgYV0ipahUFAf+FPD+2FiNvv4t9czg93yiSLK55o49PyA=",
-  "notes": "Saldo totale stimato e risultato di oggi in primo piano su tutti i 19 temi. Tocca il saldo per aprire Portafoglio con i dettagli Bitunix, oppure il risultato per vedere i periodi. In Home tocca la barra Cloud per il riepilogo della notte e la scheda della posizione per i livelli e il grafico. Segnali e protezioni invariati."
+  "proof": "MEUCIQCm8AnCtZYvEehZcmhgE03M8Blg1Ax9xyNAjz65lilGaQIgUpKX5poFzJZG3W9fHNqjEWw8vad+76rAb8qQL+7/sQI=",
+  "notes": "Tutti i 19 temi hanno una lancetta dedicata e nuovi dettagli grafici. San Siro e il tridente per il Milan, Piazza Duomo e il biscione per l’Inter. Scegli il tema in Impostazioni → Temi. Segnali e protezioni invariati."
 }
