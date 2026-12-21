@@ -1,9 +1,9 @@
 {
-  "versionCode": 231,
-  "versionName": "7.10.0",
-  "apk": "Segnali-231-unsigned.apk",
-  "sha256": "267754f9df9d5c157225f751df72b16c29cfdf3ab665ac41f627bfbd538f5041",
+  "versionCode": 232,
+  "versionName": "7.10.1",
+  "apk": "Segnali-232-unsigned.apk",
+  "sha256": "b0185bfb9c1c3301e27545bdee73b45229dc57e0af00249c30a4f81ac30dd2ba",
   "firmaLocale": true,
-  "proof": "MEUCIBNqf8UxpSxnB3TpDy912SRyrHR+BbemI+fA1NZ254cjAiEAifhjIHzgoHuEgstohn44b8BYkFbdC8QWML3E+2xoK3g=",
-  "notes": "Sei nuovi temi in Impostazioni → Aspetto e privacy → Temi → Speciali. Scegli Harry Potter, NBA, Horror, Ronin, Atlantide o Anubi. Ogni tema ha una lancetta dedicata e colori coordinati nelle schermate. I 19 temi precedenti restano disponibili. Segnali e protezioni invariati."
+  "proof": "MEUCIQDTLs7NTKSWeLZUrzK1drUu/pAuIsiBVT0BTySRmMbyDgIgTqsPSNN6Uzps1QvkljR+r4fovcTsRZA2EA4bToSCGtw=",
+  "notes": "Voldemort nella Home e Gringott in Portafoglio. Ragnatele per Horror. Nuovi simboli, cornici e tesori per Ronin, Atlantide e Anubi. Segnali e protezioni invariati."
 }
