@@ -1,9 +1,9 @@
 {
-  "versionCode": 233,
-  "versionName": "7.11.0",
-  "apk": "Segnali-233-unsigned.apk",
-  "sha256": "3522d261fc732ea409deea8c408d388433c0470efe322ce7510a52a21ea9c414",
+  "versionCode": 234,
+  "versionName": "7.11.1",
+  "apk": "Segnali-234-unsigned.apk",
+  "sha256": "f72945044ed391261851b1e19a45253a1fa4019757a8f41d7d33e99556730e8f",
   "firmaLocale": true,
-  "proof": "MEQCIFXEvqN6x67a1cLxrmT0kCQguMAYW3ru3Cchd0SeEH28AiAEoYdiepoZx8fgxbJEOTvhmbJMAGSJo0bR/fordF6jug==",
-  "notes": "Sette nuovi temi in Aspetto e privacy → Temi → Cinema, serie e motori. Valhalla, Stranger Things, Jurassic Park, Monza · Ferrari F1, Peaky Blinders, La Casa di Carta e Pirati dei Caraibi. Lancette, cornici e Portafoglio coordinati. I 25 temi precedenti restano disponibili. Segnali e protezioni invariati."
+  "proof": "MEYCIQD6az/bsuB900t+7uqqUZDY/XY8OzqLH0JTfb69WD2PYwIhAOh/ZjLttpk/6Xq4osFl1q+qBMnqiNInF75ecJveHUbY",
+  "notes": "In Analisi → Affidabilità degli avvisi → Avvisi confronti la Top 50 originale e le altre 100 in modalità Normale, anche per intervallo. Il Diario conta le uscite complete verificate anche quando è incerta solo l’uscita parziale. Selezione dei segnali e protezioni invariate."
 }
