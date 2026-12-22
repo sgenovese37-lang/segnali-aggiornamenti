@@ -1,9 +1,9 @@
 {
-  "versionCode": 237,
-  "versionName": "7.11.4",
-  "apk": "Segnali-237-unsigned.apk",
-  "sha256": "a9773525068eec69360f6fd1167832677dc2ffa023ce911d998aa9f70885c446",
+  "versionCode": 238,
+  "versionName": "7.12.0",
+  "apk": "Segnali-238-unsigned.apk",
+  "sha256": "3a40a56a6662f31bc68afa0c819aa67ba3a4f03c298dff20c0632986e4165150",
   "firmaLocale": true,
-  "proof": "MEUCIEqeNcKCVQHWix1ujVwpQeR08TOhOhul2SUYWo7KYFBRAiEA2HZVdU5KDpDGnLDi00eoCisj95zM+YiPr3GOLWHCoDU=",
-  "notes": "Con il registro privato collegato, i nuovi avvisi vengono inviati al Cloud subito dopo le notifiche e hanno la precedenza sugli arretrati durante la sincronizzazione automatica. Se manca la rete, gli invii in attesa riprendono alla sincronizzazione successiva. Le regole dei segnali restano invariate."
+  "proof": "MEYCIQC8RRRL1rJbxuiLzHLHq467qmwzIfJ8hQvTnbeaAX8gmgIhANoWMNxn6VPvqL4gHFXwwPrk999pPpnyCwnCnwUmODks",
+  "notes": "Novità in Analisi → Fonti ufficiali. Consulta Bitunix, OKX e Coinbase senza consumare crediti GPT. Apri un avviso crypto recente per vedere se Bitunix cita la coppia. Quando la tabella è verificabile trovi il passo minimo del prezzo prima e dopo la modifica. Il telefono conta i primi riscontri. Ricerca GPT a pagamento disattivata. Punteggi, notifiche, stop e ordini invariati."
 }
