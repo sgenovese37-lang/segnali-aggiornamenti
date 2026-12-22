@@ -1,9 +1,9 @@
 {
-  "versionCode": 235,
-  "versionName": "7.11.2",
-  "apk": "Segnali-235-unsigned.apk",
-  "sha256": "d5e74d831624f330209555034b97e7e5edd3002673b3269437412826f86cd9b5",
+  "versionCode": 236,
+  "versionName": "7.11.3",
+  "apk": "Segnali-236-unsigned.apk",
+  "sha256": "18665f9fa03d5d4837d0cd229b72939794dde336cf5237d271e5893ade3475a7",
   "firmaLocale": true,
-  "proof": "MEUCIBVlt19K/lAvhgkx/6yTLWqud9vZXs4mcCFsC7NhTT4yAiEA62JxrJs2zRAgRqobMjAvMotW1pn7cVFRMZxrT9EmidQ=",
-  "notes": "In Home → Posizioni il PnL aperto è verde in guadagno, rosso in perdita e neutro a zero, anche con il mini grafico. Calcoli e avvisi invariati."
+  "proof": "MEUCIGRe1B4lwLRC/S053MpCUXt6Wuoy/0a3KJLY2NIDfq2gAiEAiMqCDcqLekn6UI/LuFoLZspTFsmpKZGMSjjGION0914=",
+  "notes": "In Home → Posizioni il mini grafico segue il colore del PnL aperto anche sugli SHORT. La linea è verde in guadagno, rossa in perdita e neutra a zero o se il PnL manca. La curva continua a mostrare i prezzi."
 }
