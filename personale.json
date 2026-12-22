@@ -1,9 +1,9 @@
 {
-  "versionCode": 238,
-  "versionName": "7.12.0",
-  "apk": "Segnali-238-unsigned.apk",
-  "sha256": "3a40a56a6662f31bc68afa0c819aa67ba3a4f03c298dff20c0632986e4165150",
+  "versionCode": 239,
+  "versionName": "7.13.0",
+  "apk": "Segnali-239-unsigned.apk",
+  "sha256": "eb29a1ff1f13c6dd8fe60338ace0064c1f9f998768f3cd3f9c78ac527474265d",
   "firmaLocale": true,
-  "proof": "MEYCIQC8RRRL1rJbxuiLzHLHq467qmwzIfJ8hQvTnbeaAX8gmgIhANoWMNxn6VPvqL4gHFXwwPrk999pPpnyCwnCnwUmODks",
-  "notes": "Novità in Analisi → Fonti ufficiali. Consulta Bitunix, OKX e Coinbase senza consumare crediti GPT. Apri un avviso crypto recente per vedere se Bitunix cita la coppia. Quando la tabella è verificabile trovi il passo minimo del prezzo prima e dopo la modifica. Il telefono conta i primi riscontri. Ricerca GPT a pagamento disattivata. Punteggi, notifiche, stop e ordini invariati."
+  "proof": "MEUCIQDD9r7VoIwET5K59jADNAbYD0pkUNjSXy+H1WQa+7+cUAIgcr5r099E/m8+3g4DBP8VmPzI6QxsO8RjzIpmCP+CRUQ=",
+  "notes": "Analisi → Confronto GPT. Il telefono conserva i primi 100 avvisi della prova e separa LONG e SHORT per intervallo, con un dettaglio sui 15 minuti. A quota 100 puoi salvare un unico file per il confronto in chat. Le valutazioni del mercato avvengono separatamente. Nessuna modifica alle notifiche, nessun invio di ordini o chiamata a pagamento dall’app."
 }
