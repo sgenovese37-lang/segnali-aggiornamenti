@@ -1,9 +1,9 @@
 {
-  "versionCode": 241,
-  "versionName": "7.14.0",
-  "apk": "Segnali-241-unsigned.apk",
-  "sha256": "2e4d563f288e89c73ae354854e511ba2e70ae31a6be491a94fb8d4a13802c647",
+  "versionCode": 242,
+  "versionName": "7.14.1",
+  "apk": "Segnali-242-unsigned.apk",
+  "sha256": "78ace1421718891a544253ee076ce7dac742fc5517601e54675ea877d8884af9",
   "firmaLocale": true,
-  "proof": "MEYCIQDlnOLCd4x28Em1q8kir65ZpedlG0k/MxvHHKOOpNyJNAIhAJ/7gUlbqoaro3JB2Wx2rVlV1HeRJtOSw12loKsPYfFU",
-  "notes": "ORGANIZZA in Home, Occasioni, Radar, Portafoglio, Analisi e Impostazioni. Tocca − per spostare una voce in Altre funzioni, + per riportarla in primo piano e Fine per salvare sul telefono. Ripristina sezione riporta la schermata alla disposizione iniziale. Posizioni, avvisi di rischio e protezioni restano accessibili."
+  "proof": "MEUCIQDMXe8k1csFyjEU4smi7u9kNzqrXV7JfWknRFnUNBVa/gIgTJeXr9MH72z0YHLj8KLpxEJJVwUO70lMSojtoR8Dpq8=",
+  "notes": "Condividi risultato → Firma JohnPengu. Attiva il pulsante per mettere il pinguino e il nome in basso a destra, su Toro, Orso o una foto dalla Galleria. La firma resta ferma durante lo zoom e appare sia nel PNG salvato sia nella condivisione. Parte disattivata e il telefono ricorda la tua ultima scelta."
 }
