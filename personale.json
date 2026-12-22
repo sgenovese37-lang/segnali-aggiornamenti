@@ -1,9 +1,9 @@
 {
-  "versionCode": 239,
-  "versionName": "7.13.0",
-  "apk": "Segnali-239-unsigned.apk",
-  "sha256": "eb29a1ff1f13c6dd8fe60338ace0064c1f9f998768f3cd3f9c78ac527474265d",
+  "versionCode": 240,
+  "versionName": "7.13.1",
+  "apk": "Segnali-240-unsigned.apk",
+  "sha256": "5f171ade1acd97300785d25f24f67ef42b39c4cc86a3315b78e8216dcfbe752a",
   "firmaLocale": true,
-  "proof": "MEUCIQDD9r7VoIwET5K59jADNAbYD0pkUNjSXy+H1WQa+7+cUAIgcr5r099E/m8+3g4DBP8VmPzI6QxsO8RjzIpmCP+CRUQ=",
-  "notes": "Analisi → Confronto GPT. Il telefono conserva i primi 100 avvisi della prova e separa LONG e SHORT per intervallo, con un dettaglio sui 15 minuti. A quota 100 puoi salvare un unico file per il confronto in chat. Le valutazioni del mercato avvengono separatamente. Nessuna modifica alle notifiche, nessun invio di ordini o chiamata a pagamento dall’app."
+  "proof": "MEQCIAuQ4Vo+eP2PbpaP1ee0TU4WcjmkdYipCESS2D7pcqYjAiATkTRwfCJyUZUOtmXhwu/0rh/VbPh9H+3/YVWTe/QcxQ==",
+  "notes": "Portafoglio → Rendimento del conto. PnL in USDT e ROI di oggi, 7 giorni, 1, 3, 6 e 12 mesi. Tocca una riga per i dettagli. Un asterisco indica lo storico parziale. Condividi risultato → Carattere. Scegli Geist, Anton o Sistema. La scelta resta sul telefono."
 }
