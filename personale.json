@@ -1,9 +1,9 @@
 {
-  "versionCode": 240,
-  "versionName": "7.13.1",
-  "apk": "Segnali-240-unsigned.apk",
-  "sha256": "5f171ade1acd97300785d25f24f67ef42b39c4cc86a3315b78e8216dcfbe752a",
+  "versionCode": 241,
+  "versionName": "7.14.0",
+  "apk": "Segnali-241-unsigned.apk",
+  "sha256": "2e4d563f288e89c73ae354854e511ba2e70ae31a6be491a94fb8d4a13802c647",
   "firmaLocale": true,
-  "proof": "MEQCIAuQ4Vo+eP2PbpaP1ee0TU4WcjmkdYipCESS2D7pcqYjAiATkTRwfCJyUZUOtmXhwu/0rh/VbPh9H+3/YVWTe/QcxQ==",
-  "notes": "Portafoglio → Rendimento del conto. PnL in USDT e ROI di oggi, 7 giorni, 1, 3, 6 e 12 mesi. Tocca una riga per i dettagli. Un asterisco indica lo storico parziale. Condividi risultato → Carattere. Scegli Geist, Anton o Sistema. La scelta resta sul telefono."
+  "proof": "MEYCIQDlnOLCd4x28Em1q8kir65ZpedlG0k/MxvHHKOOpNyJNAIhAJ/7gUlbqoaro3JB2Wx2rVlV1HeRJtOSw12loKsPYfFU",
+  "notes": "ORGANIZZA in Home, Occasioni, Radar, Portafoglio, Analisi e Impostazioni. Tocca − per spostare una voce in Altre funzioni, + per riportarla in primo piano e Fine per salvare sul telefono. Ripristina sezione riporta la schermata alla disposizione iniziale. Posizioni, avvisi di rischio e protezioni restano accessibili."
 }
