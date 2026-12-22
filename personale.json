@@ -1,9 +1,9 @@
 {
-  "versionCode": 236,
-  "versionName": "7.11.3",
-  "apk": "Segnali-236-unsigned.apk",
-  "sha256": "18665f9fa03d5d4837d0cd229b72939794dde336cf5237d271e5893ade3475a7",
+  "versionCode": 237,
+  "versionName": "7.11.4",
+  "apk": "Segnali-237-unsigned.apk",
+  "sha256": "a9773525068eec69360f6fd1167832677dc2ffa023ce911d998aa9f70885c446",
   "firmaLocale": true,
-  "proof": "MEUCIGRe1B4lwLRC/S053MpCUXt6Wuoy/0a3KJLY2NIDfq2gAiEAiMqCDcqLekn6UI/LuFoLZspTFsmpKZGMSjjGION0914=",
-  "notes": "In Home → Posizioni il mini grafico segue il colore del PnL aperto anche sugli SHORT. La linea è verde in guadagno, rossa in perdita e neutra a zero o se il PnL manca. La curva continua a mostrare i prezzi."
+  "proof": "MEUCIEqeNcKCVQHWix1ujVwpQeR08TOhOhul2SUYWo7KYFBRAiEA2HZVdU5KDpDGnLDi00eoCisj95zM+YiPr3GOLWHCoDU=",
+  "notes": "Con il registro privato collegato, i nuovi avvisi vengono inviati al Cloud subito dopo le notifiche e hanno la precedenza sugli arretrati durante la sincronizzazione automatica. Se manca la rete, gli invii in attesa riprendono alla sincronizzazione successiva. Le regole dei segnali restano invariate."
 }
