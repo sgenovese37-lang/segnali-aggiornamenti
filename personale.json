@@ -1,9 +1,9 @@
 {
-  "versionCode": 248,
-  "versionName": "7.17.1",
-  "apk": "Segnali-248-unsigned.apk",
-  "sha256": "a66775df026b2765f793cdfe473ee4b0651d2e7d397d39bcec6bab689d8cd3c8",
+  "versionCode": 249,
+  "versionName": "7.18.0",
+  "apk": "Segnali-249-unsigned.apk",
+  "sha256": "8ec21221a6d4d154d919d5b3521e6547a1aee09b4a1d654f08c6644b99eb75dc",
   "firmaLocale": true,
-  "proof": "MEYCIQD45k1ZVsTPIGvL9lKlk7kKZKMKsSMdJR2cy+N27mSlBAIhALQ6OANWt6S0uCL4a4s8QD2dr8zJ8UBadhUjzX2X52J+",
-  "notes": "Nome, sigla e logo insieme per tutte le crypto del catalogo. I loghi sono inclusi nell’app e disponibili anche offline in Universi, Home, Radar e Portafoglio. Puoi cercare le crypto anche per nome. Strategia, notifiche e permessi invariati."
+  "proof": "MEUCIAXEFZ3yAZoB/Lo3wWZTDMJH/OGa9DQqvSldiTkKRHepAiEAm0jZ2F3cf/EMuNwba97ypJtFs8ceNukh7ivH/xFsiFQ=",
+  "notes": "Apri un segnale crypto in Home per simulare tre TP e lo stop con margini di 50, 55 e 60 USDT. Confronta uscita intera e a terzi. Gli importi sono lordi. Pressione Bitunix in diretta su 5 min, 15 min e 1 ora, con campioni parziali indicati. In Radar puoi attivare SCANNER DEX, silenzioso e sperimentale. Strategia e notifiche invariate."
 }
