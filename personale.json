@@ -1,9 +1,9 @@
 {
-  "versionCode": 249,
-  "versionName": "7.18.0",
-  "apk": "Segnali-249-unsigned.apk",
-  "sha256": "8ec21221a6d4d154d919d5b3521e6547a1aee09b4a1d654f08c6644b99eb75dc",
+  "versionCode": 250,
+  "versionName": "7.19.0",
+  "apk": "Segnali-250-unsigned.apk",
+  "sha256": "22fe0ecd8c0f1e054c6d002afdabc6e24277f5c6e6d33677c6e6acf8b0be5bd2",
   "firmaLocale": true,
-  "proof": "MEUCIAXEFZ3yAZoB/Lo3wWZTDMJH/OGa9DQqvSldiTkKRHepAiEAm0jZ2F3cf/EMuNwba97ypJtFs8ceNukh7ivH/xFsiFQ=",
-  "notes": "Apri un segnale crypto in Home per simulare tre TP e lo stop con margini di 50, 55 e 60 USDT. Confronta uscita intera e a terzi. Gli importi sono lordi. Pressione Bitunix in diretta su 5 min, 15 min e 1 ora, con campioni parziali indicati. In Radar puoi attivare SCANNER DEX, silenzioso e sperimentale. Strategia e notifiche invariate."
+  "proof": "MEUCIAKI9gNthSGfncjc8vTdDxHIDhdvXTKK8+I/PDVZRaU6AiEAnQZUvlI4XFE0l4DQ9sik4Y188T3DVMCzOf4qUee9kZ0=",
+  "notes": "Analisi → PRECISIONE 15M. Confronta i prossimi 100 avvisi crypto a 15 minuti con e senza pressione e DEX. Esiti simulati a un’ora, costi, stop evitati, vincite perse e controlli sui modelli. Raccolta locale automatica dopo la prima apertura. Legge dati pubblici anche in background, con consumo di rete e batteria. Pausa in Raccolta e privacy. Nessuna modifica alle notifiche o alla strategia."
 }
