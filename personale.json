@@ -1,9 +1,9 @@
 {
-  "versionCode": 252,
-  "versionName": "7.21.0",
-  "apk": "Segnali-252-unsigned.apk",
-  "sha256": "5f40e3611087302f647db4ff6e898ace96731243061ab18bdce9356be0a0766a",
+  "versionCode": 253,
+  "versionName": "7.22.0",
+  "apk": "Segnali-253-unsigned.apk",
+  "sha256": "71c24af780ad7c23f787b3320ab29b2e0180da9422f0822ee58955c10b4ec794",
   "firmaLocale": true,
-  "proof": "MEQCIEDjQcN491LxAWAB04ngXdWC+GkIuyassQ5CyhBv65+SAiBFXxy9No4I9824rNd9IPQ+bUwgoqRlPRhIvAMOjwHcwg==",
-  "notes": "Riposo intelligente in Home → Motori. ON cerca nuovi segnali. OFF sospende nuovi segnali e Radar anche dopo un riavvio, finché scegli ON o AUTO. AUTO usa gli orari già salvati. Tocca Motori per modificare gli orari e consultare le ultime 48 ore. Le pause volontarie sono escluse dai ritardi. I prezzi mancanti restano segnalati. I controlli delle posizioni richiedono telefono acceso e connesso."
+  "proof": "MEUCIQDThxW8h1udQBghth3BCqj78pRZRMnSkkZVNjMPJVYJkQIgI/FMrfAPiRjjfVwDswQXI9XCdCpcbhtk4E/tmCIp3mg=",
+  "notes": "Analisi → Laboratorio strategie → Incroci. Confronta gli stessi avvisi del Diario simulato con e senza filtro su 15M, 30M, 1H e 4H. Nove combinazioni di Flash, XGBoost e pressione. Vedi perdite evitate, profitti persi, dati disponibili e peso di una singola operazione. Il confronto Flash parte dai nuovi invii con Radar verificabile. Pressione disponibile durante la raccolta Precisione 15M. Nessun cambiamento ai segnali o alle notifiche."
 }
