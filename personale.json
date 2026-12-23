@@ -1,9 +1,9 @@
 {
-  "versionCode": 246,
-  "versionName": "7.16.1",
-  "apk": "Segnali-246-unsigned.apk",
-  "sha256": "178809c7114b99c59fa3c21fcdf386751fe32958537aa82848da8e721af07612",
+  "versionCode": 247,
+  "versionName": "7.17.0",
+  "apk": "Segnali-247-unsigned.apk",
+  "sha256": "944ec295b827fa9a82e9e8c41d18c295be24702acc74ff9085f8ed1a1624a1e7",
   "firmaLocale": true,
-  "proof": "MEYCIQDVIJm1NmeB37M6meJU6oUs7gYXWnPALCt1FM4gXW2AOAIhAIwJfkZ0RsaDwB4mfEXvDKMclzh6pfuEjzuoISX9LZGT",
-  "notes": "Un segnale, una notifica. Con RADAR 5 min attivo, MOVIMENTO FLASH indica che l’ultimo movimento sulla stessa coppia nei 30 minuti precedenti concorda con il segnale. FLASH CONTRARIO compare solo nella scheda. Nei 30 minuti successivi la scheda si aggiorna in silenzio. I movimenti isolati restano nel cruscotto. Gli avvisi FLASH separati si disattivano con questo aggiornamento. Puoi riattivarli in Radar → RADAR 5 min. Strategia e permessi invariati."
+  "proof": "MEQCIDAyEfhvhkXsggN4tzRVp5JohmafQ6g9oePnHdicM7A/AiBfnH+jUH7JGbdQgWQ4vdRNesowIRcmoSarARvp4e606w==",
+  "notes": "Universi sostituisce Occasioni nella barra in basso. Confronta il Motore 150 con la Top 150 mondiale di CoinMarketCap e cerca i contratti Bitunix. I mercati extra restano in osservazione, senza nuove notifiche. Apri Universi una volta per avviare gli aggiornamenti della classifica. Con RADAR 5 min attivo puoi confrontare i nuovi avvisi per fascia a 15 minuti. Le stime sono simulate, senza leva. La scheda mostra la posizione disponibile all’invio. Strategia e permessi invariati."
 }
