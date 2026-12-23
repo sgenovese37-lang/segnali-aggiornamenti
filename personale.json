@@ -1,9 +1,9 @@
 {
-  "versionCode": 253,
-  "versionName": "7.22.0",
-  "apk": "Segnali-253-unsigned.apk",
-  "sha256": "71c24af780ad7c23f787b3320ab29b2e0180da9422f0822ee58955c10b4ec794",
+  "versionCode": 254,
+  "versionName": "7.23.0",
+  "apk": "Segnali-254-unsigned.apk",
+  "sha256": "8b32c35ebdc1b36606c8c7698f0755bd16972ca22e1ad2152c4f73d0dd0aed4e",
   "firmaLocale": true,
-  "proof": "MEUCIQDThxW8h1udQBghth3BCqj78pRZRMnSkkZVNjMPJVYJkQIgI/FMrfAPiRjjfVwDswQXI9XCdCpcbhtk4E/tmCIp3mg=",
-  "notes": "Analisi → Laboratorio strategie → Incroci. Confronta gli stessi avvisi del Diario simulato con e senza filtro su 15M, 30M, 1H e 4H. Nove combinazioni di Flash, XGBoost e pressione. Vedi perdite evitate, profitti persi, dati disponibili e peso di una singola operazione. Il confronto Flash parte dai nuovi invii con Radar verificabile. Pressione disponibile durante la raccolta Precisione 15M. Nessun cambiamento ai segnali o alle notifiche."
+  "proof": "MEUCIFrJdX9k9uPi9ALP1KqgHlpko0JEIbpsW0Y14CCKSvoHAiEA/nvljl+5Kd9rfc6k5LVKdFjWEQL+eU+9Uibg6m5PPO0=",
+  "notes": "Analisi → Laboratorio strategie → Modelli. A 15 minuti puoi confrontare due versioni di XGBoost su 4 strategie e 12 periodi storici. Il vantaggio su SEGNALI resta incerto. Con Precisione 15M attiva il telefono registra le nuove stime e prova una correzione dopo 30 esiti validi su almeno 7 giorni per direzione e famiglia di modello. Pressione oltre 100 facoltativa, controlli a rotazione e conteggio delle note Llama. Segnali e studio GPT invariati. Nessun credito API richiesto."
 }
