@@ -1,9 +1,9 @@
 {
-  "versionCode": 254,
-  "versionName": "7.23.0",
-  "apk": "Segnali-254-unsigned.apk",
-  "sha256": "8b32c35ebdc1b36606c8c7698f0755bd16972ca22e1ad2152c4f73d0dd0aed4e",
+  "versionCode": 255,
+  "versionName": "7.23.1",
+  "apk": "Segnali-255-unsigned.apk",
+  "sha256": "8fa0b78c99ef147cc2191cd91b2137de3b05154ef77fff86fe6d0725750c9b96",
   "firmaLocale": true,
-  "proof": "MEUCIFrJdX9k9uPi9ALP1KqgHlpko0JEIbpsW0Y14CCKSvoHAiEA/nvljl+5Kd9rfc6k5LVKdFjWEQL+eU+9Uibg6m5PPO0=",
-  "notes": "Analisi → Laboratorio strategie → Modelli. A 15 minuti puoi confrontare due versioni di XGBoost su 4 strategie e 12 periodi storici. Il vantaggio su SEGNALI resta incerto. Con Precisione 15M attiva il telefono registra le nuove stime e prova una correzione dopo 30 esiti validi su almeno 7 giorni per direzione e famiglia di modello. Pressione oltre 100 facoltativa, controlli a rotazione e conteggio delle note Llama. Segnali e studio GPT invariati. Nessun credito API richiesto."
+  "proof": "MEQCIG7d4B4hnHUXIwvelxujmGfy3LwkSdGaRW7/dIqjtuWfAiBsu6kg5vv1DWHBDt3k5Lp91PsjMVPH8mt5wPDC+kZUtA==",
+  "notes": "JohnPengu arriva sulla Home con una nuova icona e un video silenzioso di 3,2 secondi all’avvio dall’icona. Tocca lo schermo per saltarlo. Le notifiche e il ritorno in app aprono direttamente la schermata prevista. Se disattivi le animazioni di Android, il video viene saltato. Segnali e strategie invariati."
 }
