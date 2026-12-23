@@ -1,9 +1,9 @@
 {
-  "versionCode": 251,
-  "versionName": "7.20.0",
-  "apk": "Segnali-251-unsigned.apk",
-  "sha256": "15dd3fb664f8c51eb19a6df73f191b85da9a5ac4d39c5ad35f1b9928556d6204",
+  "versionCode": 252,
+  "versionName": "7.21.0",
+  "apk": "Segnali-252-unsigned.apk",
+  "sha256": "5f40e3611087302f647db4ff6e898ace96731243061ab18bdce9356be0a0766a",
   "firmaLocale": true,
-  "proof": "MEQCIHoEZEbcOjoWntLPJbnvSYXxFhxi79uSUWMCFhApPaJPAiB3myMiYKGVF54gEQJ0USa9rsccaFHP8zlJA7GtamDSWw==",
-  "notes": "Analisi → LABORATORIO STRATEGIE. Confronta il motore tecnico di SEGNALI, Momentum, Mean Reversion e Adattiva. Prove a 15 minuti e altri intervalli sui dati Bitunix già presenti, grafico prima e dopo, stop, tre obiettivi e spiegazione delle perdite. Storico Binance 15M 2021 – novembre 2026 con costi e verifica XGBoost. Solo simulazioni, nessuna modifica a segnali o notifiche."
+  "proof": "MEQCIEDjQcN491LxAWAB04ngXdWC+GkIuyassQ5CyhBv65+SAiBFXxy9No4I9824rNd9IPQ+bUwgoqRlPRhIvAMOjwHcwg==",
+  "notes": "Riposo intelligente in Home → Motori. ON cerca nuovi segnali. OFF sospende nuovi segnali e Radar anche dopo un riavvio, finché scegli ON o AUTO. AUTO usa gli orari già salvati. Tocca Motori per modificare gli orari e consultare le ultime 48 ore. Le pause volontarie sono escluse dai ritardi. I prezzi mancanti restano segnalati. I controlli delle posizioni richiedono telefono acceso e connesso."
 }
