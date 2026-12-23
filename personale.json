@@ -1,9 +1,9 @@
 {
-  "versionCode": 247,
-  "versionName": "7.17.0",
-  "apk": "Segnali-247-unsigned.apk",
-  "sha256": "944ec295b827fa9a82e9e8c41d18c295be24702acc74ff9085f8ed1a1624a1e7",
+  "versionCode": 248,
+  "versionName": "7.17.1",
+  "apk": "Segnali-248-unsigned.apk",
+  "sha256": "a66775df026b2765f793cdfe473ee4b0651d2e7d397d39bcec6bab689d8cd3c8",
   "firmaLocale": true,
-  "proof": "MEQCIDAyEfhvhkXsggN4tzRVp5JohmafQ6g9oePnHdicM7A/AiBfnH+jUH7JGbdQgWQ4vdRNesowIRcmoSarARvp4e606w==",
-  "notes": "Universi sostituisce Occasioni nella barra in basso. Confronta il Motore 150 con la Top 150 mondiale di CoinMarketCap e cerca i contratti Bitunix. I mercati extra restano in osservazione, senza nuove notifiche. Apri Universi una volta per avviare gli aggiornamenti della classifica. Con RADAR 5 min attivo puoi confrontare i nuovi avvisi per fascia a 15 minuti. Le stime sono simulate, senza leva. La scheda mostra la posizione disponibile all’invio. Strategia e permessi invariati."
+  "proof": "MEYCIQD45k1ZVsTPIGvL9lKlk7kKZKMKsSMdJR2cy+N27mSlBAIhALQ6OANWt6S0uCL4a4s8QD2dr8zJ8UBadhUjzX2X52J+",
+  "notes": "Nome, sigla e logo insieme per tutte le crypto del catalogo. I loghi sono inclusi nell’app e disponibili anche offline in Universi, Home, Radar e Portafoglio. Puoi cercare le crypto anche per nome. Strategia, notifiche e permessi invariati."
 }
