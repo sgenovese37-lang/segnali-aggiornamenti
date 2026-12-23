@@ -1,9 +1,9 @@
 {
-  "versionCode": 245,
-  "versionName": "7.16.0",
-  "apk": "Segnali-245-unsigned.apk",
-  "sha256": "0e68c31418361b432a1560e567e395769b0fe49d1fa20e92473df4e23637c463",
+  "versionCode": 246,
+  "versionName": "7.16.1",
+  "apk": "Segnali-246-unsigned.apk",
+  "sha256": "178809c7114b99c59fa3c21fcdf386751fe32958537aa82848da8e721af07612",
   "firmaLocale": true,
-  "proof": "MEQCIAPSj44EL0VxhoGcYgmEy1irK6yw5OuPhWj9B6J4cnG9AiAizWhzG6Fhr2ioWWPLN2PIejcfIw/w3+8cSBbVFNuf1A==",
-  "notes": "Apri Analisi → Confronto. La Sintesi confronta RADAR e segnali tradizionali dopo 15 minuti. Scegli In comune per confrontare gli stessi movimenti. Il Registro mostra i singoli casi. Test GPT conserva il contatore e permette di importare il rapporto privato. La raccolta richiede RADAR attivo e può leggere un prezzo pubblico Bitunix aggiuntivo dopo l’avviso. Nessun nuovo permesso."
+  "proof": "MEYCIQDVIJm1NmeB37M6meJU6oUs7gYXWnPALCt1FM4gXW2AOAIhAIwJfkZ0RsaDwB4mfEXvDKMclzh6pfuEjzuoISX9LZGT",
+  "notes": "Un segnale, una notifica. Con RADAR 5 min attivo, MOVIMENTO FLASH indica che l’ultimo movimento sulla stessa coppia nei 30 minuti precedenti concorda con il segnale. FLASH CONTRARIO compare solo nella scheda. Nei 30 minuti successivi la scheda si aggiorna in silenzio. I movimenti isolati restano nel cruscotto. Gli avvisi FLASH separati si disattivano con questo aggiornamento. Puoi riattivarli in Radar → RADAR 5 min. Strategia e permessi invariati."
 }
