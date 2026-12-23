@@ -1,9 +1,9 @@
 {
-  "versionCode": 244,
-  "versionName": "7.15.1",
-  "apk": "Segnali-244-unsigned.apk",
-  "sha256": "91f28e5d7afd7de6ce3156f8f329203143d0e1237811e28c93969bfed4cbc122",
+  "versionCode": 245,
+  "versionName": "7.16.0",
+  "apk": "Segnali-245-unsigned.apk",
+  "sha256": "0e68c31418361b432a1560e567e395769b0fe49d1fa20e92473df4e23637c463",
   "firmaLocale": true,
-  "proof": "MEUCICtzFu0/O9/q1IMA/l8YDDhlr8N5Tf9d+9QIpef5E7fFAiEAq0jTMl6v7g9U6/C+qxZFzKXGsp1ZyEvjLNoz2Pa5s0I=",
-  "notes": "In Radar → RADAR 5 min attiva RADAR FLASH. Prova avviso verifica il suono e apre il grafico BTCUSDT. Tocca gli avvisi per vedere la candela interessata sul grafico a 5 min. Al massimo un avviso per coppia e direzione ogni 30 minuti. FLASH rispetta RIPOSO e il silenzioso 23–7. È facoltativo e sperimentale. Nessun ordine automatico."
+  "proof": "MEQCIAPSj44EL0VxhoGcYgmEy1irK6yw5OuPhWj9B6J4cnG9AiAizWhzG6Fhr2ioWWPLN2PIejcfIw/w3+8cSBbVFNuf1A==",
+  "notes": "Apri Analisi → Confronto. La Sintesi confronta RADAR e segnali tradizionali dopo 15 minuti. Scegli In comune per confrontare gli stessi movimenti. Il Registro mostra i singoli casi. Test GPT conserva il contatore e permette di importare il rapporto privato. La raccolta richiede RADAR attivo e può leggere un prezzo pubblico Bitunix aggiuntivo dopo l’avviso. Nessun nuovo permesso."
 }
