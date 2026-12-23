@@ -1,9 +1,9 @@
 {
-  "versionCode": 243,
-  "versionName": "7.15.0",
-  "apk": "Segnali-243-unsigned.apk",
-  "sha256": "aad8ecdc6610bd7fa31cd2ba3320e684eaa060537f7e4b1a466767a8cd37e585",
+  "versionCode": 244,
+  "versionName": "7.15.1",
+  "apk": "Segnali-244-unsigned.apk",
+  "sha256": "91f28e5d7afd7de6ce3156f8f329203143d0e1237811e28c93969bfed4cbc122",
   "firmaLocale": true,
-  "proof": "MEYCIQCW5fO3kQTT9WwQlea+Wd9ilc+dw6cA3PYeYofEdTFtGgIhALjfBmTgKiRyoexrA0nB6oWXMXtd45f+dzaU5ebg2j5F",
-  "notes": "RIPOSO in Impostazioni → Notifiche e calendario. Scegli la fascia e salva. Le nuove ricerche sul telefono si fermano e ripartono senza arretrati. I controlli sulle posizioni richiedono telefono acceso e connesso. Radar → RADAR 5 min cerca rotture e inversioni su Bitunix, misura anticipo e falsi allarmi a 15 minuti. Prova silenziosa, senza ordini. Entrambe le opzioni partono disattivate."
+  "proof": "MEUCICtzFu0/O9/q1IMA/l8YDDhlr8N5Tf9d+9QIpef5E7fFAiEAq0jTMl6v7g9U6/C+qxZFzKXGsp1ZyEvjLNoz2Pa5s0I=",
+  "notes": "In Radar → RADAR 5 min attiva RADAR FLASH. Prova avviso verifica il suono e apre il grafico BTCUSDT. Tocca gli avvisi per vedere la candela interessata sul grafico a 5 min. Al massimo un avviso per coppia e direzione ogni 30 minuti. FLASH rispetta RIPOSO e il silenzioso 23–7. È facoltativo e sperimentale. Nessun ordine automatico."
 }
