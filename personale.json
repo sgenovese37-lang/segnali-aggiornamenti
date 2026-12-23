@@ -1,9 +1,9 @@
 {
-  "versionCode": 250,
-  "versionName": "7.19.0",
-  "apk": "Segnali-250-unsigned.apk",
-  "sha256": "22fe0ecd8c0f1e054c6d002afdabc6e24277f5c6e6d33677c6e6acf8b0be5bd2",
+  "versionCode": 251,
+  "versionName": "7.20.0",
+  "apk": "Segnali-251-unsigned.apk",
+  "sha256": "15dd3fb664f8c51eb19a6df73f191b85da9a5ac4d39c5ad35f1b9928556d6204",
   "firmaLocale": true,
-  "proof": "MEUCIAKI9gNthSGfncjc8vTdDxHIDhdvXTKK8+I/PDVZRaU6AiEAnQZUvlI4XFE0l4DQ9sik4Y188T3DVMCzOf4qUee9kZ0=",
-  "notes": "Analisi → PRECISIONE 15M. Confronta i prossimi 100 avvisi crypto a 15 minuti con e senza pressione e DEX. Esiti simulati a un’ora, costi, stop evitati, vincite perse e controlli sui modelli. Raccolta locale automatica dopo la prima apertura. Legge dati pubblici anche in background, con consumo di rete e batteria. Pausa in Raccolta e privacy. Nessuna modifica alle notifiche o alla strategia."
+  "proof": "MEQCIHoEZEbcOjoWntLPJbnvSYXxFhxi79uSUWMCFhApPaJPAiB3myMiYKGVF54gEQJ0USa9rsccaFHP8zlJA7GtamDSWw==",
+  "notes": "Analisi → LABORATORIO STRATEGIE. Confronta il motore tecnico di SEGNALI, Momentum, Mean Reversion e Adattiva. Prove a 15 minuti e altri intervalli sui dati Bitunix già presenti, grafico prima e dopo, stop, tre obiettivi e spiegazione delle perdite. Storico Binance 15M 2021 – novembre 2026 con costi e verifica XGBoost. Solo simulazioni, nessuna modifica a segnali o notifiche."
 }
