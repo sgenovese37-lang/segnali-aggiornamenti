@@ -1,9 +1,9 @@
 {
-  "versionCode": 259,
-  "versionName": "7.26.0",
-  "apk": "Segnali-259-unsigned.apk",
-  "sha256": "efe3972e01c30e3a7a3cc66c9e40d9fd36a112d84228056229a64db3055d20b0",
+  "versionCode": 260,
+  "versionName": "7.26.1",
+  "apk": "Segnali-260-unsigned.apk",
+  "sha256": "4df3079a69afaca463883fbbdf4c8d31b1f128a0ea20bbab9aa4f947ad1036e8",
   "firmaLocale": true,
-  "proof": "MEQCIBSB20QoaOj3MnJsFmB/68dmp/nSeJKb/+iUMbudXjOCAiADNNbpemGwl1cVqEHXTIK518ba90A67+HIhR+9+8KtmA==",
-  "notes": "In Analisi → Pannello operativo trovi le verifiche che richiedono attenzione. Llama può usare fino a 24 richieste al giorno, di cui le extra solo a 15 minuti, entro 300 al mese. Il pannello distingue le quote dai saldi e mostra stime quando ci sono dati sufficienti. Corretto il campo di inserimento dei saldi. I consensi GPT richiedono un servizio collegato con prezzo massimo garantito. Recupero delle serie orarie con controllo delle candele incomplete. Segnali e filtri invariati."
+  "proof": "MEYCIQD/z6xWQCWEoYtzEvLVRaoQBCfhOqYG6JYuP/rtCGEbYQIhALO7/RJdPtusHOkhWhCr9CP3jhHve9OTNuye4geQXfAv",
+  "notes": "In Analisi → Pannello operativo → API e token puoi preparare una ricerca GPT sulle notizie di mercato. Serve un servizio configurato. La preparazione è gratuita. Ogni tentativo richiede conferma e riserva 0,50 USD, entro 1 USD al giorno e 10 USD al mese UTC. Il costo stimato è separato dagli importi riservati. Se disponibile puoi aprire la fonte ufficiale. Nessuna ricarica automatica da SEGNALI. Filtri e segnali invariati."
 }
