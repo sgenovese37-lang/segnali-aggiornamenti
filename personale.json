@@ -1,9 +1,9 @@
 {
-  "versionCode": 262,
-  "versionName": "7.28.0",
-  "apk": "Segnali-262-unsigned.apk",
-  "sha256": "2cf949e3aee3353fa98fa1f748f41a214ca446e6e2e46334c701bf98ff42b168",
+  "versionCode": 263,
+  "versionName": "7.28.1",
+  "apk": "Segnali-263-unsigned.apk",
+  "sha256": "500c27861cdb2f6e44c7f7ff8c2346921ee79bb763072d1b588d99ee4a7859f8",
   "firmaLocale": true,
-  "proof": "MEYCIQCWVg7iVF9aO+Yv02wNG5gM7HEASrr+IA9zZmKNr8Eb9gIhAJokB/j3mlZ+/OtA97gjoCSMmPN+2ZBPxT5HxiMEvhw/",
-  "notes": "In Analisi → Centro AI apri Verifica AI · 15 min. Con Precisione 15M attiva, puoi confrontare XGBoost e CatBoost sugli stessi avvisi e vedere perché una stima manca. CatBoost raccoglie anche stime indipendenti. Controlla i cambi di regime HMM, valuta le note di Llama e la pertinenza delle fonti GPT News. Il confronto GPT resta separato fino al rapporto finale sui 100 avvisi. Segnali e autorizzazioni di spesa invariati."
+  "proof": "MEUCIQDKyrFFSxpizZ82M/4ANkQoeCoIHiUu1N0leFpzwz3RFAIgdkP85kK/q5sMwVc+KzAfECrjpW2MNbA3BXg7HCeLs4I=",
+  "notes": "Apri il Pannello operativo dal nuovo tasto Pannello, tra Analisi e Impostazioni. Dopo la conferma Android puoi controllare consumi, crediti, motore e archivio. Chiudi per tornare alla schermata di partenza. Resta disponibile anche l’accesso da Analisi. Segnali e autorizzazioni di spesa invariati."
 }
