@@ -1,9 +1,9 @@
 {
-  "versionCode": 260,
-  "versionName": "7.26.1",
-  "apk": "Segnali-260-unsigned.apk",
-  "sha256": "4df3079a69afaca463883fbbdf4c8d31b1f128a0ea20bbab9aa4f947ad1036e8",
+  "versionCode": 261,
+  "versionName": "7.27.0",
+  "apk": "Segnali-261-unsigned.apk",
+  "sha256": "9071caab6932424ea7e0e20b32cf653cf8811b44a08fa4c4e425f72031aff412",
   "firmaLocale": true,
-  "proof": "MEYCIQD/z6xWQCWEoYtzEvLVRaoQBCfhOqYG6JYuP/rtCGEbYQIhALO7/RJdPtusHOkhWhCr9CP3jhHve9OTNuye4geQXfAv",
-  "notes": "In Analisi → Pannello operativo → API e token puoi preparare una ricerca GPT sulle notizie di mercato. Serve un servizio configurato. La preparazione è gratuita. Ogni tentativo richiede conferma e riserva 0,50 USD, entro 1 USD al giorno e 10 USD al mese UTC. Il costo stimato è separato dagli importi riservati. Se disponibile puoi aprire la fonte ufficiale. Nessuna ricarica automatica da SEGNALI. Filtri e segnali invariati."
+  "proof": "MEQCIBGb26CVXQ9CRArD2fO5+BBpGpMyNBgomsRA3tnd4WzGAiA6F4FgENi74GQI4PP9bECd48KcNOoOGYz3t0jaLqs7Dw==",
+  "notes": "SEGNALI propone ricerche GPT sui movimenti insoliti dopo l’invio degli avvisi, con priorità ai 15 minuti. Valuta è gratuito. Solo Autorizza una volta avvia la ricerca di comunicati sulla crypto e riserva 0,50 USD. Dei dati del segnale viene inviato a OpenAI solo il simbolo. Limiti condivisi con le ricerche generali di 1 USD al giorno e 10 USD al mese UTC. Puoi ignorare la proposta o disattivarla in Analisi → Pannello operativo. Nessuna modifica ai segnali."
 }
