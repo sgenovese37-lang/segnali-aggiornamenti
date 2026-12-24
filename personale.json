@@ -1,9 +1,9 @@
 {
-  "versionCode": 264,
-  "versionName": "7.28.2",
-  "apk": "Segnali-264-unsigned.apk",
-  "sha256": "28840b3f6fc22fabbdf8b2dbe0b3258db2aac381b008c553ac32ae43262bdabe",
+  "versionCode": 265,
+  "versionName": "7.29.0",
+  "apk": "Segnali-265-unsigned.apk",
+  "sha256": "203bc88dc7543316c169dd32aabd9eea1844f64b48d9ed254f0b388211027202",
   "firmaLocale": true,
-  "proof": "MEUCIDKV8Hf/r5rDC//YTEPRByCgZLnV/uLs7/43K+0QA7REAiEAx7KT6TCOUOQAUol6eG7M2+NbH2Fk9i/x5jq9WQWD53w=",
-  "notes": "Nel Pannello operativo tocca «?» accanto a ogni comando per scoprire a cosa serve, anche senza rete. Le 42 spiegazioni distinguono i controlli gratuiti dalle conferme di spesa. Tocca «Ho capito» per tornare alla stessa schermata. Segnali e impostazioni invariati."
+  "proof": "MEUCIQCCmPFtRPBUPg70IqXpWMUfxPK6+Jyf2dEqjaNM9V/hsAIgNFZkpZrJuzODdXLL2q+pzRT3rQWW1q8g07MVzAlhqh0=",
+  "notes": "Apri Pannello e scegli Dispositivo per controllare RAM, batteria, temperatura, spazio e prestazioni di SEGNALI. Tocca una scheda per i dettagli o «?» per la spiegazione. Su schermi larghi vedi i due pannelli affiancati. Le letture del dispositivo restano locali e si aggiornano ogni minuto a pannello visibile. Segnali e filtri invariati."
 }
