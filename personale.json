@@ -1,9 +1,9 @@
 {
-  "versionCode": 258,
-  "versionName": "7.25.1",
-  "apk": "Segnali-258-unsigned.apk",
-  "sha256": "936896739cbc4bbdd83cc87e0bed74b61f6bc88f971ad2f241e1270e965cfa42",
+  "versionCode": 259,
+  "versionName": "7.26.0",
+  "apk": "Segnali-259-unsigned.apk",
+  "sha256": "efe3972e01c30e3a7a3cc66c9e40d9fd36a112d84228056229a64db3055d20b0",
   "firmaLocale": true,
-  "proof": "MEUCIHLV61m7E2Q0ktwx1BByaCCHIqsO5CaY3zm9zk+vEG9fAiEAkir7WwZOhMGeosjMrDQPQHef0T//nzU75wCtlZuNcQQ=",
-  "notes": "In Analisi → Pannello operativo trovi quattro pulsanti grandi. Tocca una sezione per aprirla o richiuderla. Il riepilogo resta visibile anche a sezione chiusa. Testi e campi per saldi e soglie più grandi. Con «Consenti screenshot» puoi fotografare il pannello. Anche le registrazioni dello schermo possono includere i saldi visibili. La protezione si riattiva quando chiudi il pannello o cambi app. Segnali e filtri invariati."
+  "proof": "MEQCIBSB20QoaOj3MnJsFmB/68dmp/nSeJKb/+iUMbudXjOCAiADNNbpemGwl1cVqEHXTIK518ba90A67+HIhR+9+8KtmA==",
+  "notes": "In Analisi → Pannello operativo trovi le verifiche che richiedono attenzione. Llama può usare fino a 24 richieste al giorno, di cui le extra solo a 15 minuti, entro 300 al mese. Il pannello distingue le quote dai saldi e mostra stime quando ci sono dati sufficienti. Corretto il campo di inserimento dei saldi. I consensi GPT richiedono un servizio collegato con prezzo massimo garantito. Recupero delle serie orarie con controllo delle candele incomplete. Segnali e filtri invariati."
 }
