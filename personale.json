@@ -1,9 +1,9 @@
 {
-  "versionCode": 261,
-  "versionName": "7.27.0",
-  "apk": "Segnali-261-unsigned.apk",
-  "sha256": "9071caab6932424ea7e0e20b32cf653cf8811b44a08fa4c4e425f72031aff412",
+  "versionCode": 262,
+  "versionName": "7.28.0",
+  "apk": "Segnali-262-unsigned.apk",
+  "sha256": "2cf949e3aee3353fa98fa1f748f41a214ca446e6e2e46334c701bf98ff42b168",
   "firmaLocale": true,
-  "proof": "MEQCIBGb26CVXQ9CRArD2fO5+BBpGpMyNBgomsRA3tnd4WzGAiA6F4FgENi74GQI4PP9bECd48KcNOoOGYz3t0jaLqs7Dw==",
-  "notes": "SEGNALI propone ricerche GPT sui movimenti insoliti dopo l’invio degli avvisi, con priorità ai 15 minuti. Valuta è gratuito. Solo Autorizza una volta avvia la ricerca di comunicati sulla crypto e riserva 0,50 USD. Dei dati del segnale viene inviato a OpenAI solo il simbolo. Limiti condivisi con le ricerche generali di 1 USD al giorno e 10 USD al mese UTC. Puoi ignorare la proposta o disattivarla in Analisi → Pannello operativo. Nessuna modifica ai segnali."
+  "proof": "MEYCIQCWVg7iVF9aO+Yv02wNG5gM7HEASrr+IA9zZmKNr8Eb9gIhAJokB/j3mlZ+/OtA97gjoCSMmPN+2ZBPxT5HxiMEvhw/",
+  "notes": "In Analisi → Centro AI apri Verifica AI · 15 min. Con Precisione 15M attiva, puoi confrontare XGBoost e CatBoost sugli stessi avvisi e vedere perché una stima manca. CatBoost raccoglie anche stime indipendenti. Controlla i cambi di regime HMM, valuta le note di Llama e la pertinenza delle fonti GPT News. Il confronto GPT resta separato fino al rapporto finale sui 100 avvisi. Segnali e autorizzazioni di spesa invariati."
 }
