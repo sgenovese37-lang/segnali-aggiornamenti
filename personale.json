@@ -1,9 +1,9 @@
 {
-  "versionCode": 257,
-  "versionName": "7.25.0",
-  "apk": "Segnali-257-unsigned.apk",
-  "sha256": "ca62bcc7a47ce8f23c73067b9d6b62949fe34c0dd1b1dcde5d7a3639639da2c6",
+  "versionCode": 258,
+  "versionName": "7.25.1",
+  "apk": "Segnali-258-unsigned.apk",
+  "sha256": "936896739cbc4bbdd83cc87e0bed74b61f6bc88f971ad2f241e1270e965cfa42",
   "firmaLocale": true,
-  "proof": "MEQCIAwu/mc7IMBsSBhWga+lSELPqIVLb2Dxg1H7aPQD/tKTAiAjCw0ml08cHdAyU1zuzmgXcK62l994SBDKqCytnn7hjw==",
-  "notes": "In Analisi trovi Centro AI con LED e ultima attività di HMM, GPT, XGBoost e Llama. Il LED blu di GPT distingue il registro del telefono dal rapporto importato. Il Pannello operativo, protetto dallo sblocco Android, mostra quote Llama con registro collegato, stato del motore, spazio e backup. Crediti esterni e limiti manuali hanno data e soglie visive. I token GPT compaiono solo se misurati. Controlli ogni 30 minuti ad app aperta dopo il primo accesso al pannello. In Impostazioni distingui invii e avvisi ancora in elenco. In Analisi trovi i motivi di scarto e nel Radar puoi verificare i volumi mancanti sul telefono. Segnali, soglie operative e ordini invariati."
+  "proof": "MEUCIHLV61m7E2Q0ktwx1BByaCCHIqsO5CaY3zm9zk+vEG9fAiEAkir7WwZOhMGeosjMrDQPQHef0T//nzU75wCtlZuNcQQ=",
+  "notes": "In Analisi → Pannello operativo trovi quattro pulsanti grandi. Tocca una sezione per aprirla o richiuderla. Il riepilogo resta visibile anche a sezione chiusa. Testi e campi per saldi e soglie più grandi. Con «Consenti screenshot» puoi fotografare il pannello. Anche le registrazioni dello schermo possono includere i saldi visibili. La protezione si riattiva quando chiudi il pannello o cambi app. Segnali e filtri invariati."
 }
