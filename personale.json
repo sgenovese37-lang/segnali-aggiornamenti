@@ -1,9 +1,9 @@
 {
-  "versionCode": 255,
-  "versionName": "7.23.1",
-  "apk": "Segnali-255-unsigned.apk",
-  "sha256": "8fa0b78c99ef147cc2191cd91b2137de3b05154ef77fff86fe6d0725750c9b96",
+  "versionCode": 256,
+  "versionName": "7.24.0",
+  "apk": "Segnali-256-unsigned.apk",
+  "sha256": "4a14a9f63fe51861878ec0bf8d9f97e2d1dfea22e3949cd108bacf87ac1973b2",
   "firmaLocale": true,
-  "proof": "MEQCIG7d4B4hnHUXIwvelxujmGfy3LwkSdGaRW7/dIqjtuWfAiBsu6kg5vv1DWHBDt3k5Lp91PsjMVPH8mt5wPDC+kZUtA==",
-  "notes": "JohnPengu arriva sulla Home con una nuova icona e un video silenzioso di 3,2 secondi all’avvio dall’icona. Tocca lo schermo per saltarlo. Le notifiche e il ritorno in app aprono direttamente la schermata prevista. Se disattivi le animazioni di Android, il video viene saltato. Segnali e strategie invariati."
+  "proof": "MEQCIB1dNkwkqsgAhEmAJ2oR/Lhm7bdonzAPmNGKPzbM0H12AiAeEwy5/+hLayBwfF2wlMkqJdE+snsB1UMmZXS4qF0jew==",
+  "notes": "In Home e Portafoglio lo stop verificato diventa verde in zona di profitto lordo teorico. Salute e protezione mostra le modifiche osservate a SL e TP e confronta il netto reale con una simulazione dei livelli iniziali, quando verificabili. In Analisi → Diagnostica → Salute del sistema trovi i tempi delle scansioni, la memoria e lo stato termico del telefono. Dopo tre scansioni valide partono le nuove osservazioni. In Laboratorio strategie → Modelli confronti CatBoost e XGBoost a 15 minuti e la strategia adattiva con HMM. Per i nuovi confronti sui segnali serve Precisione 15M attiva. Segnali, notifiche e ordini invariati."
 }
