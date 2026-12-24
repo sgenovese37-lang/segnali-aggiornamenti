@@ -1,9 +1,9 @@
 {
-  "versionCode": 263,
-  "versionName": "7.28.1",
-  "apk": "Segnali-263-unsigned.apk",
-  "sha256": "500c27861cdb2f6e44c7f7ff8c2346921ee79bb763072d1b588d99ee4a7859f8",
+  "versionCode": 264,
+  "versionName": "7.28.2",
+  "apk": "Segnali-264-unsigned.apk",
+  "sha256": "28840b3f6fc22fabbdf8b2dbe0b3258db2aac381b008c553ac32ae43262bdabe",
   "firmaLocale": true,
-  "proof": "MEUCIQDKyrFFSxpizZ82M/4ANkQoeCoIHiUu1N0leFpzwz3RFAIgdkP85kK/q5sMwVc+KzAfECrjpW2MNbA3BXg7HCeLs4I=",
-  "notes": "Apri il Pannello operativo dal nuovo tasto Pannello, tra Analisi e Impostazioni. Dopo la conferma Android puoi controllare consumi, crediti, motore e archivio. Chiudi per tornare alla schermata di partenza. Resta disponibile anche l’accesso da Analisi. Segnali e autorizzazioni di spesa invariati."
+  "proof": "MEUCIDKV8Hf/r5rDC//YTEPRByCgZLnV/uLs7/43K+0QA7REAiEAx7KT6TCOUOQAUol6eG7M2+NbH2Fk9i/x5jq9WQWD53w=",
+  "notes": "Nel Pannello operativo tocca «?» accanto a ogni comando per scoprire a cosa serve, anche senza rete. Le 42 spiegazioni distinguono i controlli gratuiti dalle conferme di spesa. Tocca «Ho capito» per tornare alla stessa schermata. Segnali e impostazioni invariati."
 }
