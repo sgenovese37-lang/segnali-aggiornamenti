@@ -1,9 +1,9 @@
 {
-  "versionCode": 256,
-  "versionName": "7.24.0",
-  "apk": "Segnali-256-unsigned.apk",
-  "sha256": "4a14a9f63fe51861878ec0bf8d9f97e2d1dfea22e3949cd108bacf87ac1973b2",
+  "versionCode": 257,
+  "versionName": "7.25.0",
+  "apk": "Segnali-257-unsigned.apk",
+  "sha256": "ca62bcc7a47ce8f23c73067b9d6b62949fe34c0dd1b1dcde5d7a3639639da2c6",
   "firmaLocale": true,
-  "proof": "MEQCIB1dNkwkqsgAhEmAJ2oR/Lhm7bdonzAPmNGKPzbM0H12AiAeEwy5/+hLayBwfF2wlMkqJdE+snsB1UMmZXS4qF0jew==",
-  "notes": "In Home e Portafoglio lo stop verificato diventa verde in zona di profitto lordo teorico. Salute e protezione mostra le modifiche osservate a SL e TP e confronta il netto reale con una simulazione dei livelli iniziali, quando verificabili. In Analisi → Diagnostica → Salute del sistema trovi i tempi delle scansioni, la memoria e lo stato termico del telefono. Dopo tre scansioni valide partono le nuove osservazioni. In Laboratorio strategie → Modelli confronti CatBoost e XGBoost a 15 minuti e la strategia adattiva con HMM. Per i nuovi confronti sui segnali serve Precisione 15M attiva. Segnali, notifiche e ordini invariati."
+  "proof": "MEQCIAwu/mc7IMBsSBhWga+lSELPqIVLb2Dxg1H7aPQD/tKTAiAjCw0ml08cHdAyU1zuzmgXcK62l994SBDKqCytnn7hjw==",
+  "notes": "In Analisi trovi Centro AI con LED e ultima attività di HMM, GPT, XGBoost e Llama. Il LED blu di GPT distingue il registro del telefono dal rapporto importato. Il Pannello operativo, protetto dallo sblocco Android, mostra quote Llama con registro collegato, stato del motore, spazio e backup. Crediti esterni e limiti manuali hanno data e soglie visive. I token GPT compaiono solo se misurati. Controlli ogni 30 minuti ad app aperta dopo il primo accesso al pannello. In Impostazioni distingui invii e avvisi ancora in elenco. In Analisi trovi i motivi di scarto e nel Radar puoi verificare i volumi mancanti sul telefono. Segnali, soglie operative e ordini invariati."
 }
