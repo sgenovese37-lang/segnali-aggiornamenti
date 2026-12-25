@@ -1,9 +1,9 @@
 {
-  "versionCode": 274,
-  "versionName": "7.37.0",
-  "apk": "Segnali-274-unsigned.apk",
-  "sha256": "698aa888cd355055089447e7db756aa8255f1cc4248b15c5b569c78697b06077",
+  "versionCode": 275,
+  "versionName": "7.38.0",
+  "apk": "Segnali-275-unsigned.apk",
+  "sha256": "f31b4308ba79f0dd3eb5c862525221a17e0c47b25c871a9a96c8fd0632f0b9ae",
   "firmaLocale": true,
-  "proof": "MEYCIQDd1o9HkOe2QvujC7bLTSZPuUhh0dwA+UX/XoyE2tLLGwIhALnWnD4OviqtV7wHD2HpnUa3JOgJfp8IrdiyvNjoN18r",
-  "notes": "In Portafoglio trovi Protezione capitale. Scegli i limiti in USDT e controlla il rischio prima di entrare. Apri una posizione e tocca Proteggi guadagno per stimare stop e pareggio con i costi. I livelli sono indicativi. Nessun ordine automatico. Segnali invariati."
+  "proof": "MEUCIF/6KA/487/B9dJpe8rcS6PqW1bPfucdHrLugjXfZmOkAiEAoYajkswfJgszziytNOrmWeTCAfWe1uy/YFjJWbXiyy8=",
+  "notes": "Apri un segnale crypto e tocca Controlla ingresso per verificare prezzo, rischio, quantità e leva. In Analisi trovi il confronto dei modelli in Qualità segnali. Tocca i piccoli «?» per leggere le spiegazioni. Stime indicative, nessun ordine automatico. Segnali invariati."
 }
