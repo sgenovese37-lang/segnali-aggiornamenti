@@ -1,9 +1,9 @@
 {
-  "versionCode": 268,
-  "versionName": "7.30.0",
-  "apk": "Segnali-268-unsigned.apk",
-  "sha256": "180becbb4aa4ff07272e579d5d33f481b9d17fc3b9ff815aed1f6f459f437ab6",
+  "versionCode": 269,
+  "versionName": "7.31.0",
+  "apk": "Segnali-269-unsigned.apk",
+  "sha256": "4bed4222b7eec18b5f4846767db1c3d7976c31d587a6508c8458c99b60add6d9",
   "firmaLocale": true,
-  "proof": "MEYCIQD13DvUIVnzzuEnk48a2CHwbrEBbKx0A5CiNmE7zPKq+QIhAKrnfIPBqsl55k3n/qP4ErsPkIyq+deh17qfyx83KRo3",
-  "notes": "Solo grafica. Saldo in alto a sinistra nella Home. Nuova disposizione del riepilogo, del calendario e del grafico nel Portafoglio. Segnali, filtri, notifiche e calcoli invariati."
+  "proof": "MEUCIQCRLd036F2MQFept+vjoHLENoeNtgEp/K7cLMfcDfAuJwIgCxzc7wLl4SwxkbP3ilrvMyICoYjDBz1/V+/oBK85XTU=",
+  "notes": "Nuovo tema GTA VI. In Impostazioni → Aspetto e privacy → Temi scegli Automatico, Vice City o Ocean Drive. Il cambio tra alba e tramonto si calcola sul telefono in base alla città scelta, senza GPS. Il tema attuale resta selezionato. Segnali e notifiche invariati."
 }
