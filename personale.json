@@ -1,9 +1,9 @@
 {
-  "versionCode": 273,
-  "versionName": "7.35.0",
-  "apk": "Segnali-273-unsigned.apk",
-  "sha256": "b5a671a727cb0b21ba599a3bc051afc3c1eabd9be8c5e11d6d7c630733d63413",
+  "versionCode": 274,
+  "versionName": "7.37.0",
+  "apk": "Segnali-274-unsigned.apk",
+  "sha256": "698aa888cd355055089447e7db756aa8255f1cc4248b15c5b569c78697b06077",
   "firmaLocale": true,
-  "proof": "MEUCIQCjA6aF8/bIUQDZewvhN2+G42qP/8BprShA2lNtUMl6XAIgbCmBl9GTt5ha3Rm6YR/myqYkLOjkwuyv0IYkrT0AEYo=",
-  "notes": "In Home trovi il widget Mercato accanto al saldo ridotto. La scritta si aggiorna con i prezzi pubblici dei 150 contratti Bitunix seguiti e riassume le ultime 24 ore. Se i dati sono insufficienti o scaduti compare DATI ASSENTI. Regole dei segnali invariate."
+  "proof": "MEYCIQDd1o9HkOe2QvujC7bLTSZPuUhh0dwA+UX/XoyE2tLLGwIhALnWnD4OviqtV7wHD2HpnUa3JOgJfp8IrdiyvNjoN18r",
+  "notes": "In Portafoglio trovi Protezione capitale. Scegli i limiti in USDT e controlla il rischio prima di entrare. Apri una posizione e tocca Proteggi guadagno per stimare stop e pareggio con i costi. I livelli sono indicativi. Nessun ordine automatico. Segnali invariati."
 }
