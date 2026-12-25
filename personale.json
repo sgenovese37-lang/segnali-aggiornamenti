@@ -1,9 +1,9 @@
 {
-  "versionCode": 266,
-  "versionName": "7.29.1",
-  "apk": "Segnali-266-unsigned.apk",
-  "sha256": "96b113d1822d0e2bf71ef73282779422515543254062d92e84c7cad8724aaac1",
+  "versionCode": 267,
+  "versionName": "7.29.2",
+  "apk": "Segnali-267-unsigned.apk",
+  "sha256": "af06311d187948cd2c1a7078b4aa96d0a241bdceaad2b155d472b71dd27b0a56",
   "firmaLocale": true,
-  "proof": "MEYCIQCRMLxEMTxvJTocJDdFuMhwKrDmguE+cdvUXFrpevM9AQIhAO2ZGQq8rlgeqSV63OKNagr+qbbPEQ3UJgGNhODi6iLy",
-  "notes": "Corretto il blocco degli avvisi in Normale con modalità prudente attiva. Restano necessari almeno 85 punti, le verifiche storiche Normale e Precisione e tutti i controlli di rischio. La notifica chiarisce che il calcolo riguarda il Diario simulato. Le impostazioni restano invariate."
+  "proof": "MEUCIDQzz2+ljP/fW5Q9RlB12I42UeBoyhkXfgjreV4LS0+kAiEAxjBSYRjpDeATFhQfTsFWC0etosO6mkUHqH8ZRNy3LHo=",
+  "notes": "Il Pannello operativo segnala dati scaduti e problemi di copertura del Cloud. La notifica di prudenza scompare al termine della protezione. Adattiva evita di scaricare di nuovo lo storico quando mancano solo serie in osservazione confermate. Soglie e filtri invariati."
 }
