@@ -1,9 +1,9 @@
 {
-  "versionCode": 267,
-  "versionName": "7.29.2",
-  "apk": "Segnali-267-unsigned.apk",
-  "sha256": "af06311d187948cd2c1a7078b4aa96d0a241bdceaad2b155d472b71dd27b0a56",
+  "versionCode": 268,
+  "versionName": "7.30.0",
+  "apk": "Segnali-268-unsigned.apk",
+  "sha256": "180becbb4aa4ff07272e579d5d33f481b9d17fc3b9ff815aed1f6f459f437ab6",
   "firmaLocale": true,
-  "proof": "MEUCIDQzz2+ljP/fW5Q9RlB12I42UeBoyhkXfgjreV4LS0+kAiEAxjBSYRjpDeATFhQfTsFWC0etosO6mkUHqH8ZRNy3LHo=",
-  "notes": "Il Pannello operativo segnala dati scaduti e problemi di copertura del Cloud. La notifica di prudenza scompare al termine della protezione. Adattiva evita di scaricare di nuovo lo storico quando mancano solo serie in osservazione confermate. Soglie e filtri invariati."
+  "proof": "MEYCIQD13DvUIVnzzuEnk48a2CHwbrEBbKx0A5CiNmE7zPKq+QIhAKrnfIPBqsl55k3n/qP4ErsPkIyq+deh17qfyx83KRo3",
+  "notes": "Solo grafica. Saldo in alto a sinistra nella Home. Nuova disposizione del riepilogo, del calendario e del grafico nel Portafoglio. Segnali, filtri, notifiche e calcoli invariati."
 }
