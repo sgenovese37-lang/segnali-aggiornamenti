@@ -1,9 +1,9 @@
 {
-  "versionCode": 271,
-  "versionName": "7.33.0",
-  "apk": "Segnali-271-unsigned.apk",
-  "sha256": "73d65d7cfafbd2c172312bcf860571321d6c1921e6a8470288b1b0b82f376e55",
+  "versionCode": 272,
+  "versionName": "7.34.0",
+  "apk": "Segnali-272-unsigned.apk",
+  "sha256": "31d59a4c831537b72c99c29766d63eacecac0ea2b8db008de440b477f6ac2603",
   "firmaLocale": true,
-  "proof": "MEYCIQCGgFUXyNJStOcbO80hB9V7UvlNQxL8OAWrAxyOsoWDxwIhAKk40uOmpBnuMZs+uh5iv0obKC3HJIAa8hYui497NU/9",
-  "notes": "Nuovi avvisi crypto. Per ogni controllo fino a 2 LONG e 2 SHORT. Dopo uno stop in perdita nel Diario degli avvisi ordinari, pausa di 6 ore per lo stesso contratto e verso. In Impostazioni → Segnali puoi cambiare i limiti, vedere le esclusioni delle ultime 48 ore e richiedere la conferma di Bitcoin o XGBoost. Migliorata la precisione degli orari del Diario. Nessuna modifica agli ordini Bitunix."
+  "proof": "MEQCIBjgxcjoJRxPziz5omA7lkvnL56lbww9gz2sKHXas9bvAiACGKseVALh+5DD/IJ0XIjHVQb4+N5R0ZEQQGcZaj1J/g==",
+  "notes": "In Analisi trovi Qualità segnali. Il telefono raccoglie automaticamente i prossimi 100 avvisi crypto in un archivio separato e ti avvisa al completamento. Puoi salvare il file con le conferme dei modelli e gli esiti del Diario. Regole dei segnali invariate."
 }
