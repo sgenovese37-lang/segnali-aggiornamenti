@@ -1,9 +1,9 @@
 {
-  "versionCode": 272,
-  "versionName": "7.34.0",
-  "apk": "Segnali-272-unsigned.apk",
-  "sha256": "31d59a4c831537b72c99c29766d63eacecac0ea2b8db008de440b477f6ac2603",
+  "versionCode": 273,
+  "versionName": "7.35.0",
+  "apk": "Segnali-273-unsigned.apk",
+  "sha256": "b5a671a727cb0b21ba599a3bc051afc3c1eabd9be8c5e11d6d7c630733d63413",
   "firmaLocale": true,
-  "proof": "MEQCIBjgxcjoJRxPziz5omA7lkvnL56lbww9gz2sKHXas9bvAiACGKseVALh+5DD/IJ0XIjHVQb4+N5R0ZEQQGcZaj1J/g==",
-  "notes": "In Analisi trovi Qualità segnali. Il telefono raccoglie automaticamente i prossimi 100 avvisi crypto in un archivio separato e ti avvisa al completamento. Puoi salvare il file con le conferme dei modelli e gli esiti del Diario. Regole dei segnali invariate."
+  "proof": "MEUCIQCjA6aF8/bIUQDZewvhN2+G42qP/8BprShA2lNtUMl6XAIgbCmBl9GTt5ha3Rm6YR/myqYkLOjkwuyv0IYkrT0AEYo=",
+  "notes": "In Home trovi il widget Mercato accanto al saldo ridotto. La scritta si aggiorna con i prezzi pubblici dei 150 contratti Bitunix seguiti e riassume le ultime 24 ore. Se i dati sono insufficienti o scaduti compare DATI ASSENTI. Regole dei segnali invariate."
 }
