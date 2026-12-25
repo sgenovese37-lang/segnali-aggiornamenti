@@ -1,9 +1,9 @@
 {
-  "versionCode": 270,
-  "versionName": "7.32.0",
-  "apk": "Segnali-270-unsigned.apk",
-  "sha256": "987e3eca181044c8cb849d80d858b003fe00894ad6eeb23337f7bbbc3b01f77e",
+  "versionCode": 271,
+  "versionName": "7.33.0",
+  "apk": "Segnali-271-unsigned.apk",
+  "sha256": "73d65d7cfafbd2c172312bcf860571321d6c1921e6a8470288b1b0b82f376e55",
   "firmaLocale": true,
-  "proof": "MEQCICbHTv8pymKev+558S4dn6Cio1X9TsgHHu4HJIyUTTUrAiBuhOdwV8dX8AnqVavsQYQA/xrrsbMx+2EoEVxXsVq7yA==",
-  "notes": "AI Fusion aggiunge due temi separati, Duo e Nucleo. In Impostazioni → Aspetto e privacy → Temi scegli Aurora, Eclissi o Automatico. Il cambio segue alba e tramonto della città scelta, senza GPS. Restano il tema attuale e le tue preferenze. Solo grafica, senza nuovi servizi IA. Segnali e notifiche invariati."
+  "proof": "MEYCIQCGgFUXyNJStOcbO80hB9V7UvlNQxL8OAWrAxyOsoWDxwIhAKk40uOmpBnuMZs+uh5iv0obKC3HJIAa8hYui497NU/9",
+  "notes": "Nuovi avvisi crypto. Per ogni controllo fino a 2 LONG e 2 SHORT. Dopo uno stop in perdita nel Diario degli avvisi ordinari, pausa di 6 ore per lo stesso contratto e verso. In Impostazioni → Segnali puoi cambiare i limiti, vedere le esclusioni delle ultime 48 ore e richiedere la conferma di Bitcoin o XGBoost. Migliorata la precisione degli orari del Diario. Nessuna modifica agli ordini Bitunix."
 }
