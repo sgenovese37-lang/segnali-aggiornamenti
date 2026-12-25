@@ -1,9 +1,9 @@
 {
-  "versionCode": 269,
-  "versionName": "7.31.0",
-  "apk": "Segnali-269-unsigned.apk",
-  "sha256": "4bed4222b7eec18b5f4846767db1c3d7976c31d587a6508c8458c99b60add6d9",
+  "versionCode": 270,
+  "versionName": "7.32.0",
+  "apk": "Segnali-270-unsigned.apk",
+  "sha256": "987e3eca181044c8cb849d80d858b003fe00894ad6eeb23337f7bbbc3b01f77e",
   "firmaLocale": true,
-  "proof": "MEUCIQCRLd036F2MQFept+vjoHLENoeNtgEp/K7cLMfcDfAuJwIgCxzc7wLl4SwxkbP3ilrvMyICoYjDBz1/V+/oBK85XTU=",
-  "notes": "Nuovo tema GTA VI. In Impostazioni → Aspetto e privacy → Temi scegli Automatico, Vice City o Ocean Drive. Il cambio tra alba e tramonto si calcola sul telefono in base alla città scelta, senza GPS. Il tema attuale resta selezionato. Segnali e notifiche invariati."
+  "proof": "MEQCICbHTv8pymKev+558S4dn6Cio1X9TsgHHu4HJIyUTTUrAiBuhOdwV8dX8AnqVavsQYQA/xrrsbMx+2EoEVxXsVq7yA==",
+  "notes": "AI Fusion aggiunge due temi separati, Duo e Nucleo. In Impostazioni → Aspetto e privacy → Temi scegli Aurora, Eclissi o Automatico. Il cambio segue alba e tramonto della città scelta, senza GPS. Restano il tema attuale e le tue preferenze. Solo grafica, senza nuovi servizi IA. Segnali e notifiche invariati."
 }
