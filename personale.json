@@ -1,9 +1,9 @@
 {
-  "versionCode": 265,
-  "versionName": "7.29.0",
-  "apk": "Segnali-265-unsigned.apk",
-  "sha256": "203bc88dc7543316c169dd32aabd9eea1844f64b48d9ed254f0b388211027202",
+  "versionCode": 266,
+  "versionName": "7.29.1",
+  "apk": "Segnali-266-unsigned.apk",
+  "sha256": "96b113d1822d0e2bf71ef73282779422515543254062d92e84c7cad8724aaac1",
   "firmaLocale": true,
-  "proof": "MEUCIQCCmPFtRPBUPg70IqXpWMUfxPK6+Jyf2dEqjaNM9V/hsAIgNFZkpZrJuzODdXLL2q+pzRT3rQWW1q8g07MVzAlhqh0=",
-  "notes": "Apri Pannello e scegli Dispositivo per controllare RAM, batteria, temperatura, spazio e prestazioni di SEGNALI. Tocca una scheda per i dettagli o «?» per la spiegazione. Su schermi larghi vedi i due pannelli affiancati. Le letture del dispositivo restano locali e si aggiornano ogni minuto a pannello visibile. Segnali e filtri invariati."
+  "proof": "MEYCIQCRMLxEMTxvJTocJDdFuMhwKrDmguE+cdvUXFrpevM9AQIhAO2ZGQq8rlgeqSV63OKNagr+qbbPEQ3UJgGNhODi6iLy",
+  "notes": "Corretto il blocco degli avvisi in Normale con modalità prudente attiva. Restano necessari almeno 85 punti, le verifiche storiche Normale e Precisione e tutti i controlli di rischio. La notifica chiarisce che il calcolo riguarda il Diario simulato. Le impostazioni restano invariate."
 }
