@@ -1,9 +1,9 @@
 {
-  "versionCode": 277,
-  "versionName": "7.39.0",
-  "apk": "Segnali-277-unsigned.apk",
-  "sha256": "797aaff6e9f03b5d66ef50026dee4c59b6abcdeef2004e8e0a3d9bcdbd6750f2",
+  "versionCode": 278,
+  "versionName": "7.40.0",
+  "apk": "Segnali-278-unsigned.apk",
+  "sha256": "8ad55212d1c4acd70216109c4dd59453120ddff71d2fce0115f547f183137178",
   "firmaLocale": true,
-  "proof": "MEQCICcW7XaIdE0TEDYEdneO1M6mIZlLn8JOnWTEmvdmrdRzAiACGcvXsohv6lVT8jDGjBtrcU2NNFBLczAgUnYT5R9WGg==",
-  "notes": "Nuovo filtro attivo sui 15 e 30 minuti. Il guadagno potenziale deve essere almeno 1,5 volte il rischio dopo i costi stimati. Puoi disattivarlo in Protezioni, direzione e liquidità. In Controlla ingresso trovi medie, Ichimoku e Fibonacci. Nessun ordine automatico."
+  "proof": "MEYCIQCxRYcBWjcycL9+WF5hA4/FnNnJQjpoO74Mn9LD+Uk9DAIhAIExtDva16W+0F+CO2Fe7Aod6hPeqdbDFVbMIskhw1p0",
+  "notes": "In Controlla ingresso trovi la stima del prossimo funding Bitunix. In Analisi → Qualità segnali → Errori e scarti puoi esaminare le perdite del Diario e confrontare gli invii con gli scarti definitivi. Filtri, notifiche e quantità restano invariati."
 }
