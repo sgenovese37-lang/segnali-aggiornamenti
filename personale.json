@@ -1,9 +1,9 @@
 {
-  "versionCode": 278,
-  "versionName": "7.40.0",
-  "apk": "Segnali-278-unsigned.apk",
-  "sha256": "8ad55212d1c4acd70216109c4dd59453120ddff71d2fce0115f547f183137178",
+  "versionCode": 279,
+  "versionName": "7.41.0",
+  "apk": "Segnali-279-unsigned.apk",
+  "sha256": "aa45de508a82ec1d17ff26fe2d40abbc056dcc51aedc2132411741314ba6f287",
   "firmaLocale": true,
-  "proof": "MEYCIQCxRYcBWjcycL9+WF5hA4/FnNnJQjpoO74Mn9LD+Uk9DAIhAIExtDva16W+0F+CO2Fe7Aod6hPeqdbDFVbMIskhw1p0",
-  "notes": "In Controlla ingresso trovi la stima del prossimo funding Bitunix. In Analisi → Qualità segnali → Errori e scarti puoi esaminare le perdite del Diario e confrontare gli invii con gli scarti definitivi. Filtri, notifiche e quantità restano invariati."
+  "proof": "MEUCIQD9Fx5ogUX8KNsVyM6vLJkVYWMhtN9hxVNKYIrv+1wHDQIgVkcQs9aflfB+J2twQEoBeaqNbJ8LKLAsm0wW2ljbteA=",
+  "notes": "Analisi → Qualità segnali → Apprendimento. Due modelli locali studiano gli esiti del Diario e si verificano sui nuovi avvisi, separando gli intervalli e le direzioni. Il filtro automatico è spento finché non lo autorizzi in Controlli. Può ridurre gli avvisi, anche utili. Puoi disattivarlo in ogni momento. Nessun ordine automatico."
 }
