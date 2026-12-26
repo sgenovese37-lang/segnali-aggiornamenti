@@ -1,9 +1,9 @@
 {
-  "versionCode": 279,
-  "versionName": "7.41.0",
-  "apk": "Segnali-279-unsigned.apk",
-  "sha256": "aa45de508a82ec1d17ff26fe2d40abbc056dcc51aedc2132411741314ba6f287",
+  "versionCode": 280,
+  "versionName": "7.41.1",
+  "apk": "Segnali-280-unsigned.apk",
+  "sha256": "16f2eafd373874e616a67edf9367a2672761babb009220f316baf189f4befbec",
   "firmaLocale": true,
-  "proof": "MEUCIQD9Fx5ogUX8KNsVyM6vLJkVYWMhtN9hxVNKYIrv+1wHDQIgVkcQs9aflfB+J2twQEoBeaqNbJ8LKLAsm0wW2ljbteA=",
-  "notes": "Analisi → Qualità segnali → Apprendimento. Due modelli locali studiano gli esiti del Diario e si verificano sui nuovi avvisi, separando gli intervalli e le direzioni. Il filtro automatico è spento finché non lo autorizzi in Controlli. Può ridurre gli avvisi, anche utili. Puoi disattivarlo in ogni momento. Nessun ordine automatico."
+  "proof": "MEUCIAT63lK2OTefKNTdmL6yA+U+e/Sbqqn1OrHV6XTDk2n+AiEArWSoMmb4+0rL6mUHbWOaMzxkRzEr6w+iVEIfW5v/etg=",
+  "notes": "Apprendimento avvisa quando un modello termina l’addestramento, un filtro si attiva o viene ritirato. Tocca la notifica per aprire il gruppo. Canale Android separato e silenzioso di base. Nessuna modifica ai segnali o ai criteri del filtro."
 }
