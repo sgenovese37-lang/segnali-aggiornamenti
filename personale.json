@@ -1,9 +1,9 @@
 {
-  "versionCode": 275,
-  "versionName": "7.38.0",
-  "apk": "Segnali-275-unsigned.apk",
-  "sha256": "f31b4308ba79f0dd3eb5c862525221a17e0c47b25c871a9a96c8fd0632f0b9ae",
+  "versionCode": 276,
+  "versionName": "7.38.1",
+  "apk": "Segnali-276-unsigned.apk",
+  "sha256": "d68f185708adaf713a2c3e3e3031e60c7d4222dd96906beed942c26234bf0d0d",
   "firmaLocale": true,
-  "proof": "MEUCIF/6KA/487/B9dJpe8rcS6PqW1bPfucdHrLugjXfZmOkAiEAoYajkswfJgszziytNOrmWeTCAfWe1uy/YFjJWbXiyy8=",
-  "notes": "Apri un segnale crypto e tocca Controlla ingresso per verificare prezzo, rischio, quantità e leva. In Analisi trovi il confronto dei modelli in Qualità segnali. Tocca i piccoli «?» per leggere le spiegazioni. Stime indicative, nessun ordine automatico. Segnali invariati."
+  "proof": "MEYCIQDIqYIqeive2it8YjWK4B0pGk1rrIce27FxQEf3bUxxjwIhAK3CDu3ahX8InX4pThGytoz0M95HfhI+ua1/xpTqGcql",
+  "notes": "Rimossi i piccoli punti interrogativi aggiunti nella 7.38.0 dalle schermate e dalle finestre Android. Restano le guide originali del Pannello. Nessun cambiamento ai segnali o a «Controlla ingresso»."
 }
