@@ -1,9 +1,9 @@
 {
-  "versionCode": 276,
-  "versionName": "7.38.1",
-  "apk": "Segnali-276-unsigned.apk",
-  "sha256": "d68f185708adaf713a2c3e3e3031e60c7d4222dd96906beed942c26234bf0d0d",
+  "versionCode": 277,
+  "versionName": "7.39.0",
+  "apk": "Segnali-277-unsigned.apk",
+  "sha256": "797aaff6e9f03b5d66ef50026dee4c59b6abcdeef2004e8e0a3d9bcdbd6750f2",
   "firmaLocale": true,
-  "proof": "MEYCIQDIqYIqeive2it8YjWK4B0pGk1rrIce27FxQEf3bUxxjwIhAK3CDu3ahX8InX4pThGytoz0M95HfhI+ua1/xpTqGcql",
-  "notes": "Rimossi i piccoli punti interrogativi aggiunti nella 7.38.0 dalle schermate e dalle finestre Android. Restano le guide originali del Pannello. Nessun cambiamento ai segnali o a «Controlla ingresso»."
+  "proof": "MEQCICcW7XaIdE0TEDYEdneO1M6mIZlLn8JOnWTEmvdmrdRzAiACGcvXsohv6lVT8jDGjBtrcU2NNFBLczAgUnYT5R9WGg==",
+  "notes": "Nuovo filtro attivo sui 15 e 30 minuti. Il guadagno potenziale deve essere almeno 1,5 volte il rischio dopo i costi stimati. Puoi disattivarlo in Protezioni, direzione e liquidità. In Controlla ingresso trovi medie, Ichimoku e Fibonacci. Nessun ordine automatico."
 }
