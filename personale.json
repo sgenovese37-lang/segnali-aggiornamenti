@@ -1,9 +1,9 @@
 {
-  "versionCode": 280,
-  "versionName": "7.41.1",
-  "apk": "Segnali-280-unsigned.apk",
-  "sha256": "16f2eafd373874e616a67edf9367a2672761babb009220f316baf189f4befbec",
+  "versionCode": 281,
+  "versionName": "8.0",
+  "apk": "Segnali-281-unsigned.apk",
+  "sha256": "43fb0ee23ac660033b6b98757f29b04ca57593338ef137c312e6d31d7d372bf5",
   "firmaLocale": true,
-  "proof": "MEUCIAT63lK2OTefKNTdmL6yA+U+e/Sbqqn1OrHV6XTDk2n+AiEArWSoMmb4+0rL6mUHbWOaMzxkRzEr6w+iVEIfW5v/etg=",
-  "notes": "Apprendimento avvisa quando un modello termina l’addestramento, un filtro si attiva o viene ritirato. Tocca la notifica per aprire il gruppo. Canale Android separato e silenzioso di base. Nessuna modifica ai segnali o ai criteri del filtro."
+  "proof": "MEUCIQCE0VUx+D8IxfMDIedc64B+0FCK5Usuwwwoia7sfjVIcwIgGxoiQu/vtVhSbJ5eun0ho+r7TetnNScU8ZEo55DRyUE=",
+  "notes": "SEGNALI diventa JP TRADING by JohnPengu. Nuova grafica con due skin e solo tre sezioni: Oggi, Diario e Impostazioni. Archivio completo degli avvisi, puntata 50 e perdita massima 10 USDT, contatore della prova su 200 segnali. La pausa dopo 3 stop ora funziona: potresti ricevere meno avvisi. Obiettivo 1 a 2 invariato."
 }
