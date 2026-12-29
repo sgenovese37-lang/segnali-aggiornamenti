@@ -1,9 +1,9 @@
 {
-  "versionCode": 283,
-  "versionName": "8.1",
-  "apk": "Segnali-283-unsigned.apk",
-  "sha256": "f151ba0907cecc45c240bf0e79bc7e47cc80a5d2ef6b1d45dd46e88b4221a9af",
+  "versionCode": 284,
+  "versionName": "8.2",
+  "apk": "Segnali-284-unsigned.apk",
+  "sha256": "d7acb74f8ccf2a4b93850a92f3403088b508e8f9f32d0dd35b5d414edcae9fc4",
   "firmaLocale": true,
-  "proof": "MEUCIGymP/WczLZUfpVEOaf4MJgE/fpkjFG5Y3rkgPtKV7A7AiEAq6IA4OlCqfP3MiZgh2Lkg7Wtw3GDI3nszqBWHOqdq58=",
-  "notes": "Nuovo metodo a 4 ore con lo stop che segue il prezzo, massimo 4 segnali al giorno e freno a 150 USDT. Prova simulata silenziosa: nessuna notifica dei segnali, le vecchie notifiche sono spente. Diario con confronto tra metodo nuovo e di prima, turni, riepilogo della domenica, widget con la tua skin e pinguino completo a ogni avvio."
+  "proof": "MEUCICngYCCtH4V3QqhoRcN5pdyGba3Rh85hPl+7N9d/N1TNAiEAjbeoQWCDt9vSZd+6ELrFv1LuvQW/hAZc5diGW8hQTH4=",
+  "notes": "Layout tutto nuovo con la squadra dei pinguini e tre aspetti: Smeraldo, Notte e Carta. Grafico a candele con ingresso e stop che si sposta. Ora si dice Long e Short. Quando un'operazione si chiude puoi creare un'immagine da condividere, con la tua foto e la firma JohnPengu. Le regole dei segnali non cambiano."
 }
