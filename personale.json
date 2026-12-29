@@ -1,9 +1,9 @@
 {
-  "versionCode": 281,
-  "versionName": "8.0",
-  "apk": "Segnali-281-unsigned.apk",
-  "sha256": "43fb0ee23ac660033b6b98757f29b04ca57593338ef137c312e6d31d7d372bf5",
+  "versionCode": 282,
+  "versionName": "8.0.1",
+  "apk": "Segnali-282-unsigned.apk",
+  "sha256": "9a70ac5154a9abf34f275c6633f6f571171bbceda519778fa8b75c19057bf295",
   "firmaLocale": true,
-  "proof": "MEUCIQCE0VUx+D8IxfMDIedc64B+0FCK5Usuwwwoia7sfjVIcwIgGxoiQu/vtVhSbJ5eun0ho+r7TetnNScU8ZEo55DRyUE=",
-  "notes": "SEGNALI diventa JP TRADING by JohnPengu. Nuova grafica con due skin e solo tre sezioni: Oggi, Diario e Impostazioni. Archivio completo degli avvisi, puntata 50 e perdita massima 10 USDT, contatore della prova su 200 segnali. La pausa dopo 3 stop ora funziona: potresti ricevere meno avvisi. Obiettivo 1 a 2 invariato."
+  "proof": "MEYCIQDof4ixOQtGOOkXe41x0LiX/Rr6nAhso3vHD+ixikscQQIhAMbaNBBVREJbdDUYCMrQ8mb5Qg0NnNi7ZlWwp2Iukiar",
+  "notes": "Interruttore «Ricerca segnali» in cima alle Impostazioni per fermare e riprendere i nuovi segnali. Quattro nuove skin: Oro JohnPengu, Ghiaccio, Viola neon e Titanio. La pagina ora riempie tutto lo schermo. Nessuna modifica al metodo dei segnali."
 }
