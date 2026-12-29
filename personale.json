@@ -1,9 +1,9 @@
 {
-  "versionCode": 282,
-  "versionName": "8.0.1",
-  "apk": "Segnali-282-unsigned.apk",
-  "sha256": "9a70ac5154a9abf34f275c6633f6f571171bbceda519778fa8b75c19057bf295",
+  "versionCode": 283,
+  "versionName": "8.1",
+  "apk": "Segnali-283-unsigned.apk",
+  "sha256": "f151ba0907cecc45c240bf0e79bc7e47cc80a5d2ef6b1d45dd46e88b4221a9af",
   "firmaLocale": true,
-  "proof": "MEYCIQDof4ixOQtGOOkXe41x0LiX/Rr6nAhso3vHD+ixikscQQIhAMbaNBBVREJbdDUYCMrQ8mb5Qg0NnNi7ZlWwp2Iukiar",
-  "notes": "Interruttore «Ricerca segnali» in cima alle Impostazioni per fermare e riprendere i nuovi segnali. Quattro nuove skin: Oro JohnPengu, Ghiaccio, Viola neon e Titanio. La pagina ora riempie tutto lo schermo. Nessuna modifica al metodo dei segnali."
+  "proof": "MEUCIGymP/WczLZUfpVEOaf4MJgE/fpkjFG5Y3rkgPtKV7A7AiEAq6IA4OlCqfP3MiZgh2Lkg7Wtw3GDI3nszqBWHOqdq58=",
+  "notes": "Nuovo metodo a 4 ore con lo stop che segue il prezzo, massimo 4 segnali al giorno e freno a 150 USDT. Prova simulata silenziosa: nessuna notifica dei segnali, le vecchie notifiche sono spente. Diario con confronto tra metodo nuovo e di prima, turni, riepilogo della domenica, widget con la tua skin e pinguino completo a ogni avvio."
 }
