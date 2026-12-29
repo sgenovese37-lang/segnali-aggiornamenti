@@ -1,9 +1,9 @@
 {
-  "versionCode": 284,
-  "versionName": "8.2",
-  "apk": "Segnali-284-unsigned.apk",
-  "sha256": "d7acb74f8ccf2a4b93850a92f3403088b508e8f9f32d0dd35b5d414edcae9fc4",
+  "versionCode": 285,
+  "versionName": "8.3",
+  "apk": "Segnali-285-unsigned.apk",
+  "sha256": "b25356bd3f3ab6fd6817537202fd2735d1e22131ef57b3f111efb36409dd3a8e",
   "firmaLocale": true,
-  "proof": "MEUCICngYCCtH4V3QqhoRcN5pdyGba3Rh85hPl+7N9d/N1TNAiEAjbeoQWCDt9vSZd+6ELrFv1LuvQW/hAZc5diGW8hQTH4=",
-  "notes": "Layout tutto nuovo con la squadra dei pinguini e tre aspetti: Smeraldo, Notte e Carta. Grafico a candele con ingresso e stop che si sposta. Ora si dice Long e Short. Quando un'operazione si chiude puoi creare un'immagine da condividere, con la tua foto e la firma JohnPengu. Le regole dei segnali non cambiano."
+  "proof": "MEUCIQD6dishkATMNnJSWOHGoBaMvC+IbJo9aiWekRr1Bf5UCQIgdki2Wx6nY4AYkbZ1o14K1AleH92gA/8L8UqptUuoJug=",
+  "notes": "Il pinguino si muove e ti racconta a voce come va. Galassia delle monete, macchina del tempo e video delle operazioni da condividere. Nove aspetti tra cui scegliere. Da ora l'app guarda solo le 100 criptovalute più scambiate, niente azioni né ETF. Le altre regole dei segnali non cambiano."
 }
