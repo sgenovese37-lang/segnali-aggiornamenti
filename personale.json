@@ -1,9 +1,9 @@
 {
-  "versionCode": 286,
-  "versionName": "8.4",
-  "apk": "Segnali-286-unsigned.apk",
-  "sha256": "e0027620ff222ab0ef9654346eca3ea2564fb0d123c992da50784d6246866c0a",
+  "versionCode": 287,
+  "versionName": "8.5",
+  "apk": "Segnali-287-unsigned.apk",
+  "sha256": "19b50ed421e483fb17566140461744cb2544d88361c371699d5b0e9c34a51bc8",
   "firmaLocale": true,
-  "proof": "MEUCIEUq5TYPRkbU7gFnUMJsHMwY3o6mqSMpKDCRUtrijveEAiEA3/9R3n70KXGCQrfJPGxGPd5DS/RIVLnXFjSy+fWRORo=",
-  "notes": "Radar: vedi quali monete sono più vicine a un segnale e cosa manca. Esame: prima di aprire un'operazione tua, un semaforo ti dice quanto rischi e dove vieni liquidato. Chiedi: parla o scrivi al pinguino e ti risponde a voce. Le regole dei segnali non cambiano."
+  "proof": "MEYCIQCBR14PT5T5SmLcaJdkDwKXn2SYvZF9UUPTDU8SMcK5owIhANu+hZDDWXd1CmL++xA82yGgk2YRfdy0+c02pAkp4GX5",
+  "notes": "Mentre non c'eri: l'app riconosce se il telefono era spento o senza internet e ti dice quali segnali sono nati, seguiti a parte. In Squadra vedi tutti i controlli fatti e saltati. Ogni segnale ora spiega il perché con i suoi indicatori. Le regole dei segnali non cambiano."
 }
