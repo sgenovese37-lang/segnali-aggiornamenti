@@ -1,9 +1,9 @@
 {
-  "versionCode": 285,
-  "versionName": "8.3",
-  "apk": "Segnali-285-unsigned.apk",
-  "sha256": "b25356bd3f3ab6fd6817537202fd2735d1e22131ef57b3f111efb36409dd3a8e",
+  "versionCode": 286,
+  "versionName": "8.4",
+  "apk": "Segnali-286-unsigned.apk",
+  "sha256": "e0027620ff222ab0ef9654346eca3ea2564fb0d123c992da50784d6246866c0a",
   "firmaLocale": true,
-  "proof": "MEUCIQD6dishkATMNnJSWOHGoBaMvC+IbJo9aiWekRr1Bf5UCQIgdki2Wx6nY4AYkbZ1o14K1AleH92gA/8L8UqptUuoJug=",
-  "notes": "Il pinguino si muove e ti racconta a voce come va. Galassia delle monete, macchina del tempo e video delle operazioni da condividere. Nove aspetti tra cui scegliere. Da ora l'app guarda solo le 100 criptovalute più scambiate, niente azioni né ETF. Le altre regole dei segnali non cambiano."
+  "proof": "MEUCIEUq5TYPRkbU7gFnUMJsHMwY3o6mqSMpKDCRUtrijveEAiEA3/9R3n70KXGCQrfJPGxGPd5DS/RIVLnXFjSy+fWRORo=",
+  "notes": "Radar: vedi quali monete sono più vicine a un segnale e cosa manca. Esame: prima di aprire un'operazione tua, un semaforo ti dice quanto rischi e dove vieni liquidato. Chiedi: parla o scrivi al pinguino e ti risponde a voce. Le regole dei segnali non cambiano."
 }
