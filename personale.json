@@ -1,9 +1,9 @@
 {
-  "versionCode": 287,
-  "versionName": "8.5",
-  "apk": "Segnali-287-unsigned.apk",
-  "sha256": "19b50ed421e483fb17566140461744cb2544d88361c371699d5b0e9c34a51bc8",
+  "versionCode": 288,
+  "versionName": "8.6",
+  "apk": "Segnali-288-unsigned.apk",
+  "sha256": "f43f9cad256c8d59e033024fec5cc0f3848a9e7ac63292d36762c642ddd72a0a",
   "firmaLocale": true,
-  "proof": "MEYCIQCBR14PT5T5SmLcaJdkDwKXn2SYvZF9UUPTDU8SMcK5owIhANu+hZDDWXd1CmL++xA82yGgk2YRfdy0+c02pAkp4GX5",
-  "notes": "Mentre non c'eri: l'app riconosce se il telefono era spento o senza internet e ti dice quali segnali sono nati, seguiti a parte. In Squadra vedi tutti i controlli fatti e saltati. Ogni segnale ora spiega il perché con i suoi indicatori. Le regole dei segnali non cambiano."
+  "proof": "MEQCIE+pAh79FIFJPxt201H82sR75x3ayloioQnA9GzRTWbCAiAk8Didxwfmomxn5HwWrs3hKP0Vir5vPsZGnP9p1DcI/w==",
+  "notes": "Guardiano: dopo l'Esame l'app può seguire un'operazione aperta da te e avvisarti vicino allo stop o alla liquidazione. Lo stop va sempre messo su Bitunix. Palestra: 80 grafici veri del passato, scegli tu e sfida il pinguino. Le notifiche ora dicono che il segnale è simulato. Le regole dei segnali non cambiano."
 }
